@@ -1,40 +1,62 @@
-# TREE — WEB-GAMMA
+# TREE — WEB-GAMMA-main
 > Estructura auto-generada por generate-tree.py. Las notas entre parentesis
 > y la seccion '## RELACIONES' se PRESERVAN entre regeneraciones.
 
 ```
-WEB-GAMMA/
+WEB-GAMMA-main/
 ├── [css]
-│   ├── base.css            (tokens de marca, reset, tipografía — se carga PRIMERO en todas las páginas)
-│   ├── nav.css             (barra fija + menú celular)
-│   ├── ui.css              (botones, tags, cabeceras, tarjetas, grillas, cta-box)
-│   ├── hero.css            (hero de portada a 2 columnas y .hero-center para internas)
-│   ├── footer.css          (pie + botón flotante de WhatsApp)
-│   ├── anim.css            (niveles data-anim, aparición al scrollear, entrada del hero)
-│   ├── wsp-modal.css       (modal "contanos tu rubro" del modal de WhatsApp)
-│   ├── index.css           (solo portada: rubros, capturas, cifras, GAMMA SG, planes)
-│   ├── servicios.css       (solo servicios)
-│   ├── informacion.css     (solo información)
-│   ├── quienes-somos.css   (solo nosotros)
-│   └── contacto.css        (solo contacto: canales + formulario)
+│   ├── anim.css (niveles data-anim, aparición al scrollear, entrada del hero)
+│   ├── base.css (tokens de marca, reset, tipografía — se carga PRIMERO en todas las páginas)
+│   ├── contacto.css (solo contacto: canales + formulario)
+│   ├── footer.css (pie + botón flotante de WhatsApp)
+│   ├── hero.css (hero de portada a 2 columnas y .hero-center para internas)
+│   ├── index.css (solo portada: rubros, capturas, cifras, GAMMA SG, planes)
+│   ├── informacion.css (solo información)
+│   ├── nav.css (barra fija + menú celular)
+│   ├── quienes-somos.css (solo nosotros)
+│   ├── servicios.css (solo servicios)
+│   ├── ui.css (botones, tags, cabeceras, tarjetas, grillas, cta-box)
+│   └── wsp-modal.css (modal "contanos tu rubro" del modal de WhatsApp)
 ├── [Images]
-│   ├── og.png              (1200x630, la que muestra WhatsApp al compartir el link)
-│   ├── sg-caja.png · sg-ventas.png · sg-stock.png · sg-clientes.png · sg-estadisticas.png · sg-facturacion.png
-│   │                       (capturas reales de GAMMA SG, 07/12/2026, 1400×850; se regeneran con ../tools/capturas-sg.js)
-│   ├── caja.png · ventas.png · stock.png · clientes.png · reportes.png · facturacion.png  (capturas VIEJAS de marzo, ya no se usan)
-│   ├── logo-gamma.svg · logo-gamma.png · favicon.ico · apple-touch-icon.png
-│   └── (otros PNG sueltos: logos viejos, no se usan)
+│   ├── apple-touch-icon.png
+│   ├── caja.png
+│   ├── ChatGPT Image 31 jul 2025, 04_48_08 p.m..png
+│   ├── clientes.png
+│   ├── facturacion.png
+│   ├── favicon.ico
+│   ├── GAMMMA (3).png
+│   ├── LOGO FINAK.png
+│   ├── logo-gamma.png
+│   ├── logo-gamma.svg
+│   ├── LOGO.png
+│   ├── og.png (1200x630, la que muestra WhatsApp al compartir el link)
+│   ├── reportes.png
+│   ├── sg-caja.png
+│   ├── sg-clientes.png
+│   ├── sg-estadisticas.png
+│   ├── sg-facturacion.png
+│   ├── sg-stock.png
+│   ├── sg-ventas.png
+│   ├── stock.png
+│   └── ventas.png
 ├── [js]
-│   ├── site.js             (compartido: nivel de animación, menú, barra, reveal, contadores, analítica)
-│   ├── wsp-modal.js        (intercepta todo link a wa.me, pregunta el rubro y dispara la conversión de Ads)
-│   ├── contacto.js         (envío del formulario por fetch, solo contacto.html)
-│   └── servicios.js        (carrusel 3D viejo — YA NO se carga desde ninguna página)
-├── 404.html · robots.txt · sitemap.xml
-├── CLAUDE.md · HILO_CONVERSACION.md · TREE.md
-├── CNAME                   (gammaautomatizaciones.com)
-├── generar-logo-png.html   (herramienta de desarrollo, excluida en robots.txt)
-├── index.css               (copia vieja del css/index.css anterior al rediseño — no se carga)
-├── index.html · servicios.html · informacion.html · quienes-somos.html · contacto.html
+│   ├── contacto.js (envío del formulario por fetch, solo contacto.html)
+│   ├── servicios.js (carrusel 3D viejo — YA NO se carga desde ninguna página)
+│   ├── site.js (compartido: nivel de animación, menú, barra, reveal, contadores, analítica)
+│   └── wsp-modal.js (intercepta todo link a wa.me, pregunta el rubro y dispara la conversión de Ads)
+├── 404.html
+├── CLAUDE.md
+├── CNAME (gammaautomatizaciones.com)
+├── contacto.html
+├── generar-logo-png.html (herramienta de desarrollo, excluida en robots.txt)
+├── HILO_CONVERSACION.md
+├── index.css (copia vieja del css/index.css anterior al rediseño — no se carga)
+├── index.html
+├── informacion.html
+├── quienes-somos.html
+├── robots.txt
+├── servicios.html
+└── TREE.md
 ```
 
 ## RELACIONES
