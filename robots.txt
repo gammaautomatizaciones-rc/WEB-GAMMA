@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /generar-logo-png.html
+
+Sitemap: https://gammaautomatizaciones.com/sitemap.xml

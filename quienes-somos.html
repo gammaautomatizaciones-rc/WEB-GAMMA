@@ -3,232 +3,215 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quienes Somos | Gamma Automatizaciones</title>
-  <meta name="description" content="Somos una empresa argentina que transforma pymes con tecnologia e IA. Confianza, calidad y precios accesibles. Conoce nuestra historia y valores.">
-  <meta property="og:title" content="Quienes Somos | Gamma Automatizaciones">
-  <meta property="og:description" content="Empresa argentina de automatizacion para pymes. Confianza, calidad y precios accesibles.">
+  <title>Quiénes somos | Gamma Automatizaciones</title>
+  <meta name="description" content="Somos una empresa argentina que acompaña a pymes y comercios con tecnología simple. Confianza, calidad y precios accesibles. Conocé nuestra historia y nuestros valores.">
+  <meta name="keywords" content="quiénes somos, Gamma Automatizaciones, pymes, automatización, Argentina">
+  <link rel="canonical" href="https://gammaautomatizaciones.com/quienes-somos.html">
+  <meta property="og:title" content="Quiénes somos | Gamma Automatizaciones">
+  <meta property="og:description" content="Empresa argentina de automatización para pymes. Confianza, calidad y precios accesibles.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gammaautomatizaciones.com/quienes-somos.html">
+  <meta property="og:image" content="https://gammaautomatizaciones.com/Images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="Images/favicon.ico?v=2" sizes="any">
   <link rel="icon" href="Images/logo-gamma.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="Images/logo-gamma.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="Images/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/hero.css">
   <link rel="stylesheet" href="css/quienes-somos.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/anim.css">
   <link rel="stylesheet" href="css/wsp-modal.css">
-</head>
-<body>
 
-  <!-- NAV -->
-  <nav class="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="Images/logo-gamma.svg" alt="Gamma" class="nav-logo">
-        <span class="nav-brand-text">GAMMA</span>
-      </a>
+  <!-- Google Ads: etiqueta + conversión (la dispara el modal de WhatsApp y el formulario) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17488015524"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17488015524');
+    function gtag_report_conversion(url) {
+      var callback = function () { if (typeof(url) != 'undefined') { window.location = url; } };
+      gtag('event', 'conversion', { 'send_to': 'AW-17488015524/uYShCM6Dv4kbEKTh95JB', 'event_callback': callback });
+      return false;
+    }
+  </script>
+</head>
+
+<body>
+  <!-- Iconos reutilizados en la página -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
+  <nav class="navbar" aria-label="Principal">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="32" height="32">GAMMA</a>
       <div class="nav-links">
         <a href="index.html">Inicio</a>
-        <a href="informacion.html">Informacion</a>
+        <a href="informacion.html">Información</a>
         <a href="servicios.html">Servicios</a>
         <a href="quienes-somos.html" class="active">Nosotros</a>
         <a href="contacto.html">Contacto</a>
       </div>
-      <a href="contacto.html" class="nav-cta">Empezar</a>
-      <button class="nav-toggle" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="nav-cta">Escribinos</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
-  <!-- HERO -->
-  <header class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <div class="hero-badge">Sobre nosotros</div>
-      <h1>Aliados de tu <span class="accent">crecimiento</span></h1>
-      <p>Somos mas que una empresa de tecnologia. Nacimos para hacerle la vida mas facil a quienes emprenden, lideran o gestionan un negocio.</p>
-    </div>
-  </header>
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-center">
+      <div class="hero-bg"></div>
+      <div class="container hero-copy">
+        <span class="tag in" style="--i:0">Sobre nosotros</span>
+        <h1 class="in" style="--i:1">Aliados de tu <span class="accent">crecimiento</span></h1>
+        <p class="hero-sub in" style="--i:2">Somos más que una empresa de tecnología. Nacimos para hacerle la vida más fácil a quienes emprenden, lideran o gestionan un negocio.</p>
+      </div>
+    </section>
 
-  <!-- HISTORIA -->
-  <section class="story-section">
-    <div class="container">
-      <div class="story-grid">
-        <div class="story-content">
-          <span class="section-tag">Nuestra historia</span>
-          <h2>De emprendedores, para emprendedores</h2>
-          <p>Gamma surge de la experiencia de dos emprendedores que vieron de cerca el desgaste de llevar un negocio y la falta de herramientas practicas en el mercado.</p>
-          <p>Creamos Gamma para transformar la manera en la que las pymes y comercios pueden acceder a la tecnologia y la inteligencia artificial, con calidez humana y sin costos ocultos.</p>
+    <!-- HISTORIA -->
+    <section class="section section-alt">
+      <div class="container story">
+        <div class="story-copy">
+          <div class="section-header left">
+            <span class="tag">Nuestra historia</span>
+            <h2>De emprendedores, para emprendedores</h2>
+          </div>
+          <p>Gamma surge de la experiencia de dos emprendedores que vieron de cerca el desgaste de llevar un negocio y la falta de herramientas prácticas en el mercado.</p>
+          <p>Creamos Gamma para transformar la manera en la que las pymes y los comercios acceden a la tecnología, con calidez humana y sin costos ocultos.</p>
         </div>
-        <div class="story-values">
-          <div class="value-card">
-            <div class="value-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <div class="grid" data-reveal>
+          <article class="card card-row">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <div>
+              <h3>Confianza</h3>
+              <p>Soporte real, humano y argentino. Siempre vas a tener a alguien que te acompañe.</p>
             </div>
-            <h3>Confianza</h3>
-            <p>Soporte real, humano y argentino. Siempre vas a tener alguien para acompañarte.</p>
-          </div>
-          <div class="value-card">
-            <div class="value-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </article>
+          <article class="card card-row">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+            <div>
+              <h3>Calidad</h3>
+              <p>Cada solución es personalizada. Nos metemos de lleno en tu realidad.</p>
             </div>
-            <h3>Calidad</h3>
-            <p>Cada solucion es personalizada. Nos metemos de lleno en tu realidad.</p>
-          </div>
-          <div class="value-card">
-            <div class="value-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </article>
+          <article class="card card-row">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></div>
+            <div>
+              <h3>Accesible</h3>
+              <p>Precios transparentes y mucho más accesibles que los de las consultoras tradicionales.</p>
             </div>
-            <h3>Accesible</h3>
-            <p>Precios transparentes y mucho mas accesibles que consultoras tradicionales.</p>
-          </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- POR QUE ELEGIRNOS -->
-  <section class="reasons-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Beneficios</span>
-        <h2>Por que elegirnos?</h2>
-        <p>Lo que nos diferencia del resto</p>
-      </div>
-      <div class="reasons-grid">
-        <div class="reason-card">
-          <div class="reason-number">01</div>
-          <h3>Hablamos tu idioma</h3>
-          <p>Nada de tecnicismos ni procesos imposibles. Hacemos que la tecnologia sea simple y util para vos.</p>
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Beneficios</span>
+          <h2>¿Por qué elegirnos?</h2>
+          <p>Lo que nos diferencia del resto.</p>
         </div>
-        <div class="reason-card">
-          <div class="reason-number">02</div>
-          <h3>Ahorro desde el dia 1</h3>
-          <p>Ahorras tiempo y dinero desde el primer mes. Automatizar es invertir en tranquilidad y eficiencia.</p>
-        </div>
-        <div class="reason-card">
-          <div class="reason-number">03</div>
-          <h3>Soluciones escalables</h3>
-          <p>Empiezan por lo basico y te acompañan a medida que creces. Sin limites.</p>
-        </div>
-        <div class="reason-card">
-          <div class="reason-number">04</div>
-          <h3>Seguridad total</h3>
-          <p>Tu informacion y procesos quedan siempre bajo control, con total seguridad y privacidad.</p>
+        <div class="grid grid-2" data-reveal>
+          <article class="card"><span class="card-num">01</span><h3>Hablamos tu idioma</h3><p>Nada de tecnicismos ni procesos imposibles. Hacemos que la tecnología sea simple y útil para vos.</p></article>
+          <article class="card"><span class="card-num">02</span><h3>Ahorro desde el día 1</h3><p>Ahorrás tiempo y dinero desde el primer mes. Automatizar es invertir en tranquilidad y eficiencia.</p></article>
+          <article class="card"><span class="card-num">03</span><h3>Soluciones escalables</h3><p>Empiezan por lo básico y te acompañan a medida que crecés. Sin límites.</p></article>
+          <article class="card"><span class="card-num">04</span><h3>Seguridad total</h3><p>Tu información y tus procesos quedan siempre bajo control, con total seguridad y privacidad.</p></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TESTIMONIOS -->
-  <section class="testimonios-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Testimonios</span>
-        <h2>Lo que dicen nuestros clientes</h2>
-        <p>Historias reales de quienes confiaron en Gamma</p>
-      </div>
-      <div class="testimonios-grid">
-        <div class="testimonio-card">
-          <div class="testimonio-quote">
-            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" opacity="0.3"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-          </div>
-          <p>Desde que automatizamos con Gamma, la administracion de mi empresa es otra. Menos estres, mas control y mas tiempo libre.</p>
+    <!-- TESTIMONIOS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Testimonios</span>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p>Historias reales de quienes confiaron en Gamma.</p>
         </div>
-        <div class="testimonio-card">
-          <div class="testimonio-quote">
-            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" opacity="0.3"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-          </div>
-          <p>El mejor soporte, siempre me ayudan rapido y me dan soluciones concretas.</p>
-        </div>
-        <div class="testimonio-card">
-          <div class="testimonio-quote">
-            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" opacity="0.3"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-          </div>
-          <p>Implementaron bots en mi negocio y ahora atiendo consultas 24/7 sin estar pegado al telefono. Increible el cambio.</p>
-        </div>
-        <div class="testimonio-card">
-          <div class="testimonio-quote">
-            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" opacity="0.3"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-          </div>
-          <p>Pense que la automatizacion era cara y complicada, pero Gamma me demostro lo contrario. Todo fue sencillo y rentable.</p>
-        </div>
-        <div class="testimonio-card">
-          <div class="testimonio-quote">
-            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" opacity="0.3"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-          </div>
-          <p>La facturacion automatica me ahorra horas semanales. Ahora puedo enfocarme en crecer mi marca en lugar de papeleo.</p>
+        <div class="grid grid-3" data-reveal>
+          <article class="card quote">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
+            <p>Desde que automatizamos con Gamma, la administración de mi empresa es otra. Menos estrés, más control y más tiempo libre.</p>
+          </article>
+          <article class="card quote">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
+            <p>El mejor soporte, siempre me ayudan rápido y me dan soluciones concretas.</p>
+          </article>
+          <article class="card quote">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
+            <p>Implementaron bots en mi negocio y ahora atiendo consultas 24/7 sin estar pegado al teléfono. Increíble el cambio.</p>
+          </article>
+          <article class="card quote">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
+            <p>Pensé que la automatización era cara y complicada, pero Gamma me demostró lo contrario. Todo fue sencillo y rentable.</p>
+          </article>
+          <article class="card quote">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
+            <p>La facturación automática me ahorra horas semanales. Ahora puedo enfocarme en hacer crecer mi marca en lugar de ocuparme del papeleo.</p>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="cta-section">
-    <div class="container">
-      <div class="cta-box">
-        <h2>Sumate a la evolucion digital</h2>
-        <p>Con Gamma, la tecnologia deja de ser un problema y se convierte en tu mejor aliada.</p>
-        <a href="contacto.html" class="btn btn-primary btn-lg">Habla con nosotros</a>
+    <!-- CTA FINAL -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Sumate a la evolución digital</h2>
+          <p>Con Gamma, la tecnología deja de ser un problema y se convierte en tu mejor aliada.</p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">Hablá con nosotros</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- FOOTER -->
+  <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="wsp-float" aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28"><use href="#i-wsp"/></svg>
+  </a>
+
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <div class="footer-brand">
-            <img src="Images/logo-gamma.svg" alt="Gamma" class="footer-logo">
-            <span>GAMMA</span>
-          </div>
-          <p class="footer-desc">Automatizamos tu negocio para que crezcas mas rapido y eficiente.</p>
+          <div class="footer-brand"><img src="Images/logo-gamma.svg" alt="" width="32" height="32">GAMMA</div>
+          <p class="footer-desc">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p>
         </div>
         <div class="footer-col">
           <h4>Contacto</h4>
-          <a href="mailto:gamma.automatizaciones@gmail.com">gamma.automatizaciones@gmail.com</a>
-          <a href="https://wa.me/5493855134762" target="_blank">+54 9 3855 13-4762</a>
-          <a href="https://instagram.com/gamma.caba" target="_blank">@gamma.caba</a>
+          <a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a>
+          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a>
+          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a>
         </div>
         <div class="footer-col">
           <h4>Enlaces</h4>
           <a href="servicios.html">Servicios</a>
-          <a href="quienes-somos.html">Quienes somos</a>
+          <a href="informacion.html">Información</a>
+          <a href="quienes-somos.html">Quiénes somos</a>
           <a href="contacto.html">Contacto</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Gamma Automatizaciones. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Gamma Automatizaciones. Todos los derechos reservados.</p>
+        <p>Soporte argentino, en tu idioma.</p>
       </div>
     </div>
   </footer>
 
+  <script src="js/site.js"></script>
   <script src="js/wsp-modal.js"></script>
-  <script>
-    // Mobile nav
-    const toggle = document.querySelector('.nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    if (toggle) {
-      toggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
-        toggle.classList.toggle('active');
-      });
-    }
-
-    // Scroll reveal
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('.value-card, .reason-card, .testimonio-card, .cta-box, .story-content').forEach(el => {
-      el.classList.add('reveal');
-      observer.observe(el);
-    });
-  </script>
-
 </body>
 </html>

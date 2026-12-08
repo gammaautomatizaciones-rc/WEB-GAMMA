@@ -3,304 +3,239 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Informacion | Gamma Automatizaciones</title>
-  <meta name="description" content="Mision, vision y propuesta de valor de Gamma. Soluciones a medida, implementacion rapida, acompañamiento humano y precios accesibles para tu negocio.">
-  <meta property="og:title" content="Informacion | Gamma Automatizaciones">
-  <meta property="og:description" content="Conoce nuestra mision, vision y como resolvemos los problemas de tu negocio con tecnologia.">
+  <title>Información | Gamma Automatizaciones</title>
+  <meta name="description" content="Misión, visión y propuesta de valor de Gamma Automatizaciones: soluciones a medida, implementación rápida, acompañamiento humano y precios accesibles para tu negocio.">
+  <meta name="keywords" content="automatización, pymes, misión, visión, propuesta de valor, Argentina">
+  <link rel="canonical" href="https://gammaautomatizaciones.com/informacion.html">
+  <meta property="og:title" content="Información | Gamma Automatizaciones">
+  <meta property="og:description" content="Conocé nuestra misión, nuestra visión y cómo resolvemos los problemas de tu negocio.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gammaautomatizaciones.com/informacion.html">
+  <meta property="og:image" content="https://gammaautomatizaciones.com/Images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="Images/favicon.ico?v=2" sizes="any">
   <link rel="icon" href="Images/logo-gamma.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="Images/logo-gamma.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="Images/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/hero.css">
   <link rel="stylesheet" href="css/informacion.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/anim.css">
   <link rel="stylesheet" href="css/wsp-modal.css">
-</head>
-<body>
 
-  <!-- NAV -->
-  <nav class="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="Images/logo-gamma.svg" alt="Gamma" class="nav-logo">
-        <span class="nav-brand-text">GAMMA</span>
-      </a>
+  <!-- Google Ads: etiqueta + conversión (la dispara el modal de WhatsApp y el formulario) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17488015524"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17488015524');
+    function gtag_report_conversion(url) {
+      var callback = function () { if (typeof(url) != 'undefined') { window.location = url; } };
+      gtag('event', 'conversion', { 'send_to': 'AW-17488015524/uYShCM6Dv4kbEKTh95JB', 'event_callback': callback });
+      return false;
+    }
+  </script>
+</head>
+
+<body>
+  <!-- Iconos reutilizados en la página -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
+  <nav class="navbar" aria-label="Principal">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="32" height="32">GAMMA</a>
       <div class="nav-links">
         <a href="index.html">Inicio</a>
-        <a href="informacion.html" class="active">Informacion</a>
+        <a href="informacion.html" class="active">Información</a>
         <a href="servicios.html">Servicios</a>
         <a href="quienes-somos.html">Nosotros</a>
         <a href="contacto.html">Contacto</a>
       </div>
-      <a href="contacto.html" class="nav-cta">Empezar</a>
-      <button class="nav-toggle" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="nav-cta">Escribinos</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
-  <!-- HERO -->
-  <header class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <div class="hero-badge">Conocenos</div>
-      <h1>Tecnologia que impulsa <span class="accent">tu negocio</span></h1>
-      <p>Gamma Automatizaciones es una empresa argentina dedicada a transformar la forma en que las pymes y los emprendedores gestionan su dia a dia.</p>
-    </div>
-  </header>
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-center">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <div class="hero-copy">
+          <span class="tag in" style="--i:0">Conocenos</span>
+          <h1 class="in" style="--i:1">Tecnología que impulsa <span class="accent">tu negocio</span></h1>
+          <p class="hero-sub in" style="--i:2">Gamma Automatizaciones es una empresa argentina dedicada a transformar la forma en que las pymes y los emprendedores gestionan su día a día.</p>
+        </div>
+      </div>
+    </section>
 
-  <!-- MISION & VISION -->
-  <section class="mv-section">
-    <div class="container">
-      <div class="mv-grid">
-        <div class="mv-card">
-          <div class="mv-icon">
-            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-          </div>
-          <div class="mv-label">Mision</div>
-          <h3>Democratizar la tecnologia</h3>
-          <p>Democratizar el acceso a la tecnologia y la inteligencia artificial, acercando soluciones simples, efectivas y personalizadas a todos los emprendedores y empresas.</p>
-        </div>
-        <div class="mv-card">
-          <div class="mv-icon">
-            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-          </div>
-          <div class="mv-label">Vision</div>
-          <h3>Referentes en automatizacion</h3>
-          <p>Ser referentes en automatizacion y tecnologia aplicada a negocios en Argentina y Latinoamerica, impulsando la evolucion digital de quienes buscan innovar.</p>
+    <!-- MISIÓN Y VISIÓN -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid grid-2" data-reveal>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <span class="mv-label">Misión</span>
+            <h3>Democratizar la tecnología</h3>
+            <p>Democratizar el acceso a la tecnología, acercando soluciones simples, efectivas y personalizadas a todos los emprendedores y empresas.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <span class="mv-label">Visión</span>
+            <h3>Referentes en automatización</h3>
+            <p>Ser referentes en automatización y tecnología aplicada a negocios en Argentina y Latinoamérica, impulsando la evolución digital de quienes buscan innovar.</p>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROPUESTA DE VALOR -->
-  <section class="propuesta-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Propuesta de valor</span>
-        <h2>Lo que nos hace diferentes</h2>
-        <p>Cada detalle pensado para que tu experiencia sea la mejor</p>
-      </div>
-      <div class="propuesta-grid">
-        <div class="propuesta-card">
-          <div class="propuesta-icon">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Soluciones a medida</h3>
-          <p>Cada negocio es unico, y nuestro trabajo tambien. Diseñamos segun tu realidad.</p>
+    <!-- PROPUESTA DE VALOR -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Propuesta de valor</span>
+          <h2>Lo que nos hace diferentes</h2>
+          <p>Cada detalle pensado para que tu experiencia sea la mejor.</p>
         </div>
-        <div class="propuesta-card">
-          <div class="propuesta-icon">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>
-          </div>
-          <h3>Implementacion rapida</h3>
-          <p>Sin complicaciones ni tecnicismos. Ponemos todo en marcha en tiempo record.</p>
-        </div>
-        <div class="propuesta-card">
-          <div class="propuesta-icon">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <h3>Acompañamiento humano</h3>
-          <p>Estamos para asesorarte, responder tus dudas y ayudarte a crecer en cada paso.</p>
-        </div>
-        <div class="propuesta-card">
-          <div class="propuesta-icon">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-          </div>
-          <h3>Precios claros</h3>
-          <p>Precios accesibles y transparentes, sin sorpresas ni costos ocultos.</p>
-        </div>
-        <div class="propuesta-card">
-          <div class="propuesta-icon">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </div>
-          <h3>Tecnologia de vanguardia</h3>
-          <p>Herramientas modernas adaptadas al dia a dia real de tu emprendimiento.</p>
+        <div class="grid grid-3" data-reveal>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Soluciones a medida</h3>
+            <p>Cada negocio es único, y nuestro trabajo también. Diseñamos según tu realidad.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></div>
+            <h3>Implementación rápida</h3>
+            <p>Sin complicaciones ni tecnicismos. Ponemos todo en marcha en tiempo récord.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div>
+            <h3>Acompañamiento humano</h3>
+            <p>Estamos para asesorarte, responder tus dudas y ayudarte a crecer en cada paso.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></div>
+            <h3>Precios claros</h3>
+            <p>Precios accesibles y transparentes, sin sorpresas ni costos ocultos.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></div>
+            <h3>Tecnología de vanguardia</h3>
+            <p>Herramientas modernas adaptadas al día a día real de tu emprendimiento.</p>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- QUE RESOLVEMOS -->
-  <section class="problemas-section">
-    <div class="container">
-      <div class="problemas-wrapper">
-        <div class="problemas-content">
-          <span class="section-tag">Problemas que resolvemos</span>
-          <h2>Sabemos lo que enfrentas</h2>
-          <p>Entendemos los desafios del dia a dia de un emprendedor porque los vivimos en carne propia.</p>
+    <!-- PROBLEMAS QUE RESOLVEMOS -->
+    <section class="section section-alt">
+      <div class="container problemas">
+        <div class="section-header left">
+          <span class="tag">Problemas que resolvemos</span>
+          <h2>Sabemos lo que enfrentás</h2>
+          <p>Entendemos los desafíos del día a día de un emprendedor porque los vivimos en carne propia.</p>
         </div>
-        <div class="problemas-list">
-          <div class="problema-item">
-            <div class="problema-icon">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            </div>
-            <div>
-              <h4>Procesos repetitivos</h4>
-              <p>Tareas manuales que consumen tu tiempo y el de tu equipo.</p>
-            </div>
-          </div>
-          <div class="problema-item">
-            <div class="problema-icon">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            </div>
-            <div>
-              <h4>Datos desorganizados</h4>
-              <p>Falta de informacion confiable y centralizada para tomar decisiones.</p>
-            </div>
-          </div>
-          <div class="problema-item">
-            <div class="problema-icon">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            </div>
-            <div>
-              <h4>Comunicacion desordenada</h4>
-              <p>Atencion al cliente manual y sin seguimiento profesional.</p>
-            </div>
-          </div>
-          <div class="problema-item">
-            <div class="problema-icon">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            </div>
-            <div>
-              <h4>Herramientas desconectadas</h4>
-              <p>Falta de integracion entre tus plataformas digitales.</p>
-            </div>
-          </div>
-          <div class="problema-item">
-            <div class="problema-icon">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            </div>
-            <div>
-              <h4>Dificultad para escalar</h4>
-              <p>No poder crecer sin multiplicar costos y estructura.</p>
-            </div>
-          </div>
+        <div class="grid" data-reveal>
+          <article class="card card-row">
+            <div class="card-icon danger"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div>
+            <div><h4>Procesos repetitivos</h4><p>Tareas manuales que consumen tu tiempo y el de tu equipo.</p></div>
+          </article>
+          <article class="card card-row">
+            <div class="card-icon danger"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div>
+            <div><h4>Datos desorganizados</h4><p>Falta de información confiable y centralizada para tomar decisiones.</p></div>
+          </article>
+          <article class="card card-row">
+            <div class="card-icon danger"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div>
+            <div><h4>Comunicación desordenada</h4><p>Atención al cliente manual y sin seguimiento profesional.</p></div>
+          </article>
+          <article class="card card-row">
+            <div class="card-icon danger"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div>
+            <div><h4>Herramientas desconectadas</h4><p>Falta de integración entre las distintas herramientas que usás en tu negocio.</p></div>
+          </article>
+          <article class="card card-row">
+            <div class="card-icon danger"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div>
+            <div><h4>Dificultad para escalar</h4><p>No poder crecer sin multiplicar costos y estructura.</p></div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- BENEFICIOS -->
-  <section class="beneficios-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Beneficios</span>
-        <h2>Ventajas de automatizar con Gamma</h2>
-        <p>Resultados que impactan desde el primer dia</p>
-      </div>
-      <div class="beneficios-grid">
-        <div class="beneficio-card">
-          <div class="beneficio-number">01</div>
-          <div class="beneficio-check">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h3>Ahorro de tiempo</h3>
-          <p>Reduccion de errores humanos y horas de trabajo manual innecesario.</p>
+    <!-- BENEFICIOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Beneficios</span>
+          <h2>Ventajas de automatizar con Gamma</h2>
+          <p>Resultados que se notan desde el primer día.</p>
         </div>
-        <div class="beneficio-card">
-          <div class="beneficio-number">02</div>
-          <div class="beneficio-check">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h3>Mayor productividad</h3>
-          <p>Control total sobre tus operaciones y procesos del negocio.</p>
-        </div>
-        <div class="beneficio-card">
-          <div class="beneficio-number">03</div>
-          <div class="beneficio-check">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h3>Imagen profesional</h3>
-          <p>Experiencia de primera para vos y tus clientes en cada interaccion.</p>
-        </div>
-        <div class="beneficio-card">
-          <div class="beneficio-number">04</div>
-          <div class="beneficio-check">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h3>Tecnologia accesible</h3>
-          <p>Acceso a herramientas que antes solo tenian las grandes empresas.</p>
-        </div>
-        <div class="beneficio-card">
-          <div class="beneficio-number">05</div>
-          <div class="beneficio-check">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h3>Soporte local</h3>
-          <p>Equipo argentino, rapido y en tu idioma. Siempre cerca para ayudarte.</p>
+        <div class="grid grid-3" data-reveal>
+          <article class="card"><span class="card-num">01</span><div class="card-icon green"><svg width="20" height="20"><use href="#i-check"/></svg></div><h3>Ahorro de tiempo</h3><p>Reducción de errores humanos y de horas de trabajo manual innecesario.</p></article>
+          <article class="card"><span class="card-num">02</span><div class="card-icon green"><svg width="20" height="20"><use href="#i-check"/></svg></div><h3>Mayor productividad</h3><p>Control total sobre tus operaciones y los procesos de tu negocio.</p></article>
+          <article class="card"><span class="card-num">03</span><div class="card-icon green"><svg width="20" height="20"><use href="#i-check"/></svg></div><h3>Imagen profesional</h3><p>Una experiencia de primera para vos y tus clientes en cada interacción.</p></article>
+          <article class="card"><span class="card-num">04</span><div class="card-icon green"><svg width="20" height="20"><use href="#i-check"/></svg></div><h3>Tecnología accesible</h3><p>Acceso a herramientas que antes solo tenían las grandes empresas.</p></article>
+          <article class="card"><span class="card-num">05</span><div class="card-icon green"><svg width="20" height="20"><use href="#i-check"/></svg></div><h3>Soporte local</h3><p>Equipo argentino, rápido y en tu idioma. Siempre cerca para ayudarte.</p></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="cta-section">
-    <div class="container">
-      <div class="cta-box">
-        <h2>Listo para dar el siguiente paso?</h2>
-        <p>Contactanos y descubri como podemos transformar la gestion de tu negocio.</p>
-        <a href="contacto.html" class="btn btn-primary btn-lg">Habla con nuestro equipo</a>
+    <!-- CTA FINAL -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-box">
+          <h2>¿Listo para dar el siguiente paso?</h2>
+          <p>Contactanos y descubrí cómo podemos transformar la gestión de tu negocio.</p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">Hablá con nuestro equipo</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- FOOTER -->
+  <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="wsp-float" aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28"><use href="#i-wsp"/></svg>
+  </a>
+
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <div class="footer-brand">
-            <img src="Images/logo-gamma.svg" alt="Gamma" class="footer-logo">
-            <span>GAMMA</span>
-          </div>
-          <p class="footer-desc">Automatizamos tu negocio para que crezcas mas rapido y eficiente.</p>
+          <div class="footer-brand"><img src="Images/logo-gamma.svg" alt="" width="32" height="32">GAMMA</div>
+          <p class="footer-desc">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p>
         </div>
         <div class="footer-col">
           <h4>Contacto</h4>
-          <a href="mailto:gamma.automatizaciones@gmail.com">gamma.automatizaciones@gmail.com</a>
-          <a href="https://wa.me/5493855134762" target="_blank">+54 9 3855 13-4762</a>
-          <a href="https://instagram.com/gamma.caba" target="_blank">@gamma.caba</a>
+          <a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a>
+          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a>
+          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a>
         </div>
         <div class="footer-col">
           <h4>Enlaces</h4>
           <a href="servicios.html">Servicios</a>
-          <a href="quienes-somos.html">Quienes somos</a>
+          <a href="informacion.html">Información</a>
+          <a href="quienes-somos.html">Quiénes somos</a>
           <a href="contacto.html">Contacto</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Gamma Automatizaciones. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Gamma Automatizaciones. Todos los derechos reservados.</p>
+        <p>Soporte argentino, en tu idioma.</p>
       </div>
     </div>
   </footer>
 
+  <script src="js/site.js"></script>
   <script src="js/wsp-modal.js"></script>
-  <script>
-    // Mobile nav
-    const toggle = document.querySelector('.nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    if (toggle) {
-      toggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
-        toggle.classList.toggle('active');
-      });
-    }
-
-    // Scroll reveal
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('.mv-card, .propuesta-card, .problema-item, .beneficio-card, .cta-box').forEach(el => {
-      el.classList.add('reveal');
-      observer.observe(el);
-    });
-  </script>
-
 </body>
 </html>

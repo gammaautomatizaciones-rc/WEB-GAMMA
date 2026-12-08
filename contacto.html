@@ -4,204 +4,184 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto | Gamma Automatizaciones</title>
-  <meta name="description" content="Contactanos por WhatsApp, email o Instagram. Respondemos rapido. Primera consulta gratuita. Automatiza tu negocio con Gamma.">
+  <meta name="description" content="Escribinos por WhatsApp, email o Instagram, o mandá tu consulta desde el formulario. Respondemos rápido y la primera consulta es sin cargo.">
+  <meta name="keywords" content="contacto, automatización, pymes, bots whatsapp, sistema de gestión, Argentina">
+  <link rel="canonical" href="https://gammaautomatizaciones.com/contacto.html">
   <meta property="og:title" content="Contacto | Gamma Automatizaciones">
-  <meta property="og:description" content="Contactanos por WhatsApp, email o Instagram. Primera consulta gratuita.">
+  <meta property="og:description" content="Contanos qué necesitás y te respondemos rápido. La primera consulta es sin cargo.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gammaautomatizaciones.com/contacto.html">
+  <meta property="og:image" content="https://gammaautomatizaciones.com/Images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="Images/favicon.ico?v=2" sizes="any">
   <link rel="icon" href="Images/logo-gamma.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="Images/logo-gamma.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="Images/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/hero.css">
   <link rel="stylesheet" href="css/contacto.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/anim.css">
   <link rel="stylesheet" href="css/wsp-modal.css">
 
-  <!-- Google Ads gtag.js -->
+  <!-- Google Ads: etiqueta + conversión (la dispara el modal de WhatsApp y el formulario) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17488015524"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'AW-17488015524');
-  </script>
-  <script>
-    // Misma conversion que el resto del sitio. callback opcional para no perder
-    // el evento si la pagina navega justo despues.
     function gtag_report_conversion(url) {
-      var callback = function () {
-        if (typeof(url) != 'undefined') { window.location = url; }
-      };
-      gtag('event', 'conversion', {
-          'send_to': 'AW-17488015524/uYShCM6Dv4kbEKTh95JB',
-          'event_callback': callback
-      });
+      var callback = function () { if (typeof(url) != 'undefined') { window.location = url; } };
+      gtag('event', 'conversion', { 'send_to': 'AW-17488015524/uYShCM6Dv4kbEKTh95JB', 'event_callback': callback });
       return false;
     }
   </script>
 </head>
-<body>
 
-  <!-- NAV -->
-  <nav class="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="Images/logo-gamma.svg" alt="Gamma" class="nav-logo">
-        <span class="nav-brand-text">GAMMA</span>
-      </a>
+<body>
+  <!-- Iconos reutilizados en la página -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
+  <nav class="navbar" aria-label="Principal">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="32" height="32">GAMMA</a>
       <div class="nav-links">
         <a href="index.html">Inicio</a>
-        <a href="informacion.html">Informacion</a>
+        <a href="informacion.html">Información</a>
         <a href="servicios.html">Servicios</a>
         <a href="quienes-somos.html">Nosotros</a>
         <a href="contacto.html" class="active">Contacto</a>
       </div>
-      <a href="contacto.html" class="nav-cta">Empezar</a>
-      <button class="nav-toggle" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="nav-cta">Escribinos</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
-  <!-- CONTACTO - TODO EN UNA PANTALLA -->
-  <main class="contact-page">
-    <div class="contact-bg"></div>
-    <div class="container">
-      <div class="contact-grid">
-
-        <!-- LADO IZQUIERDO -->
-        <div class="contact-info">
-          <div class="hero-badge">Contacto</div>
-          <h1>Hablemos de tu <span class="accent">proyecto</span></h1>
-          <p class="contact-intro">Contanos que necesitas y te respondemos rapido.</p>
-
-          <div class="contact-channels">
-            <a href="https://wa.me/5493855134762" target="_blank" class="channel-card">
-              <div class="channel-icon whatsapp">
-                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              </div>
-              <div class="channel-text">
-                <h4>WhatsApp</h4>
-                <span>+54 9 3855 13-4762</span>
-              </div>
-              <svg class="channel-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-
-            <a href="mailto:gamma.automatizaciones@gmail.com" class="channel-card">
-              <div class="channel-icon email">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </div>
-              <div class="channel-text">
-                <h4>Email</h4>
-                <span>gamma.automatizaciones@gmail.com</span>
-              </div>
-              <svg class="channel-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-
-            <a href="https://instagram.com/gamma.caba" target="_blank" class="channel-card">
-              <div class="channel-icon instagram">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-              </div>
-              <div class="channel-text">
-                <h4>Instagram</h4>
-                <span>@gamma.caba</span>
-              </div>
-              <svg class="channel-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-
-          <p class="contact-footer-text">&copy; 2025 Gamma Automatizaciones</p>
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-center">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <div class="hero-copy">
+          <span class="tag in" style="--i:0">Contacto</span>
+          <h1 class="in" style="--i:1">Hablemos de tu <span class="accent">proyecto</span></h1>
+          <p class="hero-sub in" style="--i:2">Contanos qué necesitás y te respondemos rápido. La primera consulta es sin cargo.</p>
         </div>
-
-        <!-- FORMULARIO -->
-        <div class="contact-form-wrapper">
-          <div class="form-card">
-            <h3>Envia tu mensaje</h3>
-            <form class="contact-form" id="contact-form" action="https://formspree.io/f/mjkoojqy" method="POST">
-              <div class="form-row">
-                <div class="field">
-                  <input type="text" id="nombre" name="nombre" placeholder=" " required>
-                  <label for="nombre">Nombre</label>
-                </div>
-                <div class="field">
-                  <input type="email" id="email" name="email" placeholder=" " required>
-                  <label for="email">Email</label>
-                </div>
-              </div>
-
-              <div class="field">
-                <input type="text" id="asunto" name="asunto" placeholder=" ">
-                <label for="asunto">Asunto (opcional)</label>
-              </div>
-
-              <div class="field">
-                <textarea id="mensaje" name="mensaje" placeholder=" " required></textarea>
-                <label for="mensaje">Mensaje</label>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-submit">
-                Enviar mensaje
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-              </button>
-              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            </form>
-          </div>
-        </div>
-
       </div>
-    </div>
+    </section>
+
+    <!-- CANALES + FORMULARIO -->
+    <section class="section contact-section">
+      <div class="container contact-grid">
+        <div class="channels" data-reveal>
+          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener" class="card card-row">
+            <div class="card-icon green"><svg width="20" height="20"><use href="#i-wsp"/></svg></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <span>+54 9 3855 13-4762</span>
+            </div>
+            <svg class="channel-arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="mailto:info@gammaautomatizaciones.com" class="card card-row">
+            <div class="card-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+            <div>
+              <h4>Email</h4>
+              <span>info@gammaautomatizaciones.com</span>
+            </div>
+            <svg class="channel-arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener" class="card card-row">
+            <div class="card-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></div>
+            <div>
+              <h4>Instagram</h4>
+              <span>@gamma.caba</span>
+            </div>
+            <svg class="channel-arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <p class="contact-note">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Te respondemos rápido por cualquiera de los tres canales.
+          </p>
+        </div>
+
+        <div class="card form-card">
+          <h3>Enviá tu mensaje</h3>
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/mjkoojqy" method="POST">
+            <div class="form-row">
+              <div class="field">
+                <input type="text" id="nombre" name="nombre" placeholder=" " autocomplete="name" required>
+                <label for="nombre">Nombre</label>
+              </div>
+              <div class="field">
+                <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required>
+                <label for="email">Email</label>
+              </div>
+            </div>
+            <div class="field">
+              <input type="text" id="asunto" name="asunto" placeholder=" ">
+              <label for="asunto">Asunto (opcional)</label>
+            </div>
+            <div class="field">
+              <textarea id="mensaje" name="mensaje" placeholder=" " required></textarea>
+              <label for="mensaje">Mensaje</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              Enviar mensaje
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="wsp-float" aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28"><use href="#i-wsp"/></svg>
+  </a>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><img src="Images/logo-gamma.svg" alt="" width="32" height="32">GAMMA</div>
+          <p class="footer-desc">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a>
+          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a>
+          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a>
+        </div>
+        <div class="footer-col">
+          <h4>Enlaces</h4>
+          <a href="servicios.html">Servicios</a>
+          <a href="informacion.html">Información</a>
+          <a href="quienes-somos.html">Quiénes somos</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gamma Automatizaciones. Todos los derechos reservados.</p>
+        <p>Soporte argentino, en tu idioma.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
   <script src="js/wsp-modal.js"></script>
-  <script>
-    // Envio del formulario por fetch, no por POST nativo.
-    // Dos motivos: el visitante no sale del sitio a la pagina del proveedor, y la
-    // conversion de Ads se dispara sin competir con la navegacion.
-    // Para migrar de Formspree a Resend se cambia SOLO el action del <form>.
-    (function () {
-      var form = document.getElementById('contact-form');
-      var status = document.getElementById('form-status');
-      if (!form) return;
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        status.className = 'form-status';
-        status.textContent = 'Enviando...';
-
-        fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { 'Accept': 'application/json' }
-        }).then(function (res) {
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          status.className = 'form-status ok';
-          status.textContent = 'Listo, recibimos tu mensaje. Te respondemos a la brevedad.';
-          form.reset();
-          if (typeof gtag_report_conversion === 'function') gtag_report_conversion();
-        }).catch(function () {
-          // Nunca decir "enviado" si fallo: el que escribe se queda esperando una
-          // respuesta que no va a llegar.
-          status.className = 'form-status error';
-          status.innerHTML = 'No se pudo enviar. Escribinos por WhatsApp: ' +
-            '<a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 385 513 4762</a>';
-        }).then(function () { btn.disabled = false; });
-      });
-    })();
-  </script>
-  <script>
-    // Mobile nav
-    const toggle = document.querySelector('.nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    if (toggle) {
-      toggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
-        toggle.classList.toggle('active');
-      });
-    }
-  </script>
-
+  <script src="js/contacto.js"></script>
 </body>
 </html>
