@@ -1,78 +1,62 @@
-/* GAMMA — comportamiento compartido de todas las páginas: nivel de animación, menú celular,
-   barra al scrollear, aparición de tarjetas, contadores y analítica propia. Sin librerías. */
+/* GAMMA — comportamiento compartido de todas las páginas: tema claro/oscuro, nivel de animación, menú celular,
+   aparición de tarjetas, contadores y analítica propia. Sin librerías. */
 (function () {
   var html = document.documentElement;
-  html.classList.add('js');
 
-  // Nivel de animación: guardado > preferencia del sistema > completas
-  var nivel = '';
-  try { nivel = localStorage.getItem('gamma_anim') || ''; } catch (e) { nivel = ''; }
-  if (!nivel) nivel = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : 'full';
-  html.dataset.anim = nivel;
-
-  // Menú celular
-  var toggle = document.querySelector('.nav-toggle');
-  var links = document.querySelector('.nav-links');
-  if (toggle && links) {
-    toggle.addEventListener('click', function () {
-      var abierto = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', abierto ? 'true' : 'false');
-    });
-    links.addEventListener('click', function (e) {
-      if (!e.target.closest('a')) return;
-      links.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    });
+  // Nivel de animación y tema: los fija el <head> antes de pintar (hora de Argentina); esto es solo el respaldo
+  if (!html.dataset.anim) {
+    var nivel = '';
+    try { nivel = localStorage.getItem('gamma_anim') || ''; } catch (e) { nivel = ''; }
+    html.dataset.anim = nivel || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : 'full');
   }
+  if (!html.dataset.theme) html.dataset.theme = 'light';
+  var full = html.dataset.anim === 'full';
+  var io = 'IntersectionObserver' in window;
 
-  // Barra: marca cuando ya se scrolleó
-  var nav = document.querySelector('.navbar');
-  function marcarScroll() { if (nav) nav.classList.toggle('scrolled', scrollY > 24); }
-  addEventListener('scroll', marcarScroll, { passive: true });
-  marcarScroll();
-
-  // Aparición al scrollear: cada [data-reveal] escalona hasta 12 hijos (tope de la regla)
-  var grupos = document.querySelectorAll('[data-reveal]');
-  grupos.forEach(function (g) {
-    Array.prototype.forEach.call(g.children, function (hijo, i) {
-      hijo.style.setProperty('--i', Math.min(i, 11));
+  // Botón de tema: la elección vale para esta visita; en la próxima manda la hora de Argentina
+  document.querySelectorAll('.tt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var n = html.dataset.theme === 'dark' ? 'light' : 'dark';
+      html.dataset.theme = n;
+      try { sessionStorage.gamma_theme = n; } catch (e) {}
     });
   });
-  if ('IntersectionObserver' in window) {
-    var obs = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        en.target.classList.add('is-in');
-        obs.unobserve(en.target);
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    grupos.forEach(function (g) { obs.observe(g); });
-  } else {
-    grupos.forEach(function (g) { g.classList.add('is-in'); });
+
+  // Menú celular
+  var nav = document.querySelector('.nav'), nt = document.querySelector('.nt');
+  if (nav && nt) {
+    nt.addEventListener('click', function () { nt.setAttribute('aria-expanded', nav.classList.toggle('open')); });
+    document.querySelectorAll('.nl a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); nt.setAttribute('aria-expanded', 'false'); });
+    });
   }
 
-  // Contadores de las cifras (idea kpi-contador-count-up): solo con animaciones completas
-  function contar(el) {
-    var m = el.textContent.trim().match(/^([^\d]*)(\d+)([^\d]*)$/);
-    if (!m) return; // "24/7" y similares quedan fijos
-    var pre = m[1], fin = parseInt(m[2], 10), post = m[3], t0 = null;
-    function paso(ts) {
-      if (!t0) t0 = ts;
-      var p = Math.min((ts - t0) / 1200, 1), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = pre + Math.round(e * fin) + post;
-      if (p < 1) requestAnimationFrame(paso);
-    }
-    requestAnimationFrame(paso);
+  // Aparición al scrollear: [data-reveal] con retraso escalonado de hasta 6 pasos (solo con animaciones completas)
+  var els = document.querySelectorAll('[data-reveal]');
+  if (!full || !io) els.forEach(function (e) { e.classList.add('on'); });
+  else {
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('on'); o.unobserve(x.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function (e, i) { if (!e.style.getPropertyValue('--i')) e.style.setProperty('--i', i % 6); o.observe(e); });
   }
-  var statsEl = document.querySelector('.stats');
-  if (statsEl && nivel === 'full' && 'IntersectionObserver' in window) {
-    var obsStats = new IntersectionObserver(function (entries) {
-      if (!entries[0].isIntersecting) return;
-      statsEl.querySelectorAll('.stat-number').forEach(contar);
-      obsStats.disconnect();
-    }, { threshold: 0.4 });
-    obsStats.observe(statsEl);
-  }
+
+  // Contadores de las cifras: arrancan en 0 recién cuando se ven (solo con animaciones completas)
+  if (full && io) document.querySelectorAll('[data-count]').forEach(function (el) {
+    var fin = +el.dataset.count, pre = el.dataset.pre || '', post = el.dataset.suf || '';
+    el.textContent = pre + 0 + post;
+    var oc = new IntersectionObserver(function (xs) {
+      if (!xs[0].isIntersecting) return;
+      oc.disconnect();
+      var t0 = performance.now();
+      (function paso(t) {
+        var p = Math.min((t - t0) / 1100, 1);
+        el.textContent = pre + Math.round(fin * (1 - Math.pow(1 - p, 3))) + post;
+        if (p < 1) requestAnimationFrame(paso);
+      })(t0);
+    }, { threshold: 0.6 });
+    oc.observe(el);
+  });
 
   // Analítica propia: visitas, clics en botones y profundidad de scroll
   var API = 'https://gamma-analytics.gammasg.workers.dev';
@@ -81,23 +65,18 @@
   function mandar(ruta, datos) {
     datos.site = SITE;
     datos.page = pagina;
-    fetch(API + ruta, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(datos)
-    }).catch(function () {});
+    fetch(API + ruta, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) }).catch(function () {});
   }
-  mandar('/api/visit', {
-    referrer: document.referrer,
-    user_agent: navigator.userAgent,
-    screen_w: screen.width,
-    screen_h: screen.height
-  });
-  // En fase de captura: el modal de WhatsApp frena la propagación y si no, no se contaría el clic
+  mandar('/api/visit', { referrer: document.referrer, user_agent: navigator.userAgent, screen_w: screen.width, screen_h: screen.height });
+  // Nombre del clic: data-track > id > "sección:texto". En fase de captura porque el modal de WhatsApp frena la propagación
+  function nombre(el) {
+    if (el.dataset.track || el.id) return el.dataset.track || el.id;
+    var sec = el.closest('section[id]'), donde = sec ? sec.id : (el.closest('header') ? 'hero' : 'pagina');
+    return donde + ':' + (el.textContent || el.getAttribute('aria-label') || 'clic').trim().toLowerCase().replace(/[^a-z0-9áéíóúñ]+/g, '-').slice(0, 40);
+  }
   document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-track], .btn-wsp, .wsp-float, .nav-cta, .btn-primary, .btn-ghost');
-    if (!el) return;
-    mandar('/api/click', { element: el.dataset.track || el.id || el.className.split(' ')[0] });
+    var el = e.target.closest('[data-track], a.btn, .tb, .tt, .snav a, a.cat, .wf');
+    if (el) mandar('/api/click', { element: nombre(el) });
   }, true);
   var maxScroll = 0;
   addEventListener('scroll', function () {

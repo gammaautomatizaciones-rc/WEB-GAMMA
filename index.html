@@ -22,14 +22,15 @@
   <link rel="apple-touch-icon" href="Images/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>(function(){var d=document.documentElement,l,t;try{l=localStorage.gamma_anim}catch(e){}if(l!=='full'&&l!=='reduced'&&l!=='none')l=matchMedia('(prefers-reduced-motion:reduce)').matches?'none':'full';d.dataset.anim=l;try{t=sessionStorage.gamma_theme}catch(e){}if(t!=='light'&&t!=='dark'){var h=(new Date().getUTCHours()+21)%24;t=(h>=20||h<7)?'dark':'light'}d.dataset.theme=t})()</script>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/nav.css">
   <link rel="stylesheet" href="css/ui.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/index.css">
-  <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/anim.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/wsp-modal.css">
 
   <!-- Google Ads: etiqueta + conversión (la dispara el modal de WhatsApp y el formulario) -->
@@ -46,274 +47,91 @@
     }
   </script>
 </head>
-
 <body>
-  <!-- Iconos reutilizados en la página -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
-  </svg>
-
-  <nav class="navbar" aria-label="Principal">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-brand"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="32" height="32">GAMMA</a>
-      <div class="nav-links">
-        <a href="index.html" class="active">Inicio</a>
-        <a href="informacion.html">Información</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="quienes-somos.html">Nosotros</a>
-        <a href="contacto.html">Contacto</a>
-      </div>
-      <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="nav-cta">Escribinos</a>
-      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" aria-label="Principal"><div class="wrap in">
+  <a class="brand" href="index.html"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="30" height="30">GAMMA</a>
+  <div class="nl"><a href="index.html" class="act">Inicio</a><a href="informacion.html">Información</a><a href="servicios.html">Servicios</a><a href="quienes-somos.html">Nosotros</a><a href="contacto.html">Contacto</a></div>
+  <button class="tt" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+  <a class="cta btn y s" data-track="nav-cta" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener">Escribinos</a>
+  <button class="nt" type="button" aria-label="Abrir menú" aria-expanded="false"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+</div></nav>
+<main>
+<header class="hero"><div class="wrap">
+  <div class="hg">
+    <div>
+      <span class="tag">Sistema de gestión para tu negocio</span>
+      <h1>Controlá tu negocio <span class="gr">desde un solo lugar</span></h1>
+      <p class="sub">GAMMA SG es el sistema con el que manejás caja, ventas, stock, clientes y facturación. Simple, rápido y con soporte humano.</p>
+      <div class="acts"><a id="btn-wsp-hero" class="btn w lg" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20el%20sistema%20de%20gestion%20GAMMA%20SG" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Hablar por WhatsApp</a><a id="btn-ver-sistema" class="btn g lg" href="#sistema">Ver el sistema <svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+      <ul class="trust"><li><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sin compromiso</li><li><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Respuesta inmediata</li><li><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Soporte argentino</li></ul>
     </div>
-  </nav>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-bg"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="tag in" style="--i:0">Sistema de gestión para tu negocio</span>
-          <h1 class="in" style="--i:1">Controlá tu negocio <span class="accent">desde un solo lugar</span></h1>
-          <p class="hero-sub in" style="--i:2">GAMMA SG es el sistema con el que manejás caja, ventas, stock, clientes y facturación. Simple, rápido y con soporte humano.</p>
-          <div class="hero-actions in" style="--i:3">
-            <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20el%20sistema%20de%20gestion%20GAMMA%20SG" target="_blank" rel="noopener" class="btn btn-wsp btn-lg" id="btn-wsp-hero">
-              <svg width="22" height="22"><use href="#i-wsp"/></svg>Hablar por WhatsApp
-            </a>
-            <a href="#sistema" class="btn btn-ghost btn-lg" id="btn-ver-sistema">
-              Ver el sistema
-              <svg class="chev" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
-            </a>
-          </div>
-          <div class="hero-trust in" style="--i:4">
-            <span><svg width="14" height="14"><use href="#i-check"/></svg>Sin compromiso</span>
-            <span><svg width="14" height="14"><use href="#i-check"/></svg>Respuesta inmediata</span>
-            <span><svg width="14" height="14"><use href="#i-check"/></svg>Soporte argentino</span>
-          </div>
-          <div class="rubros in" style="--i:5">
-            <p class="rubros-label">Ideal para</p>
-            <span>&#127915; Agencia de lotería</span>
-            <span>&#127860; Bar / Restaurante</span>
-            <span>&#128170; Gimnasio</span>
-            <span>&#127790; Kiosco / Almacén</span>
-            <span>&#128241; Celulares</span>
-            <span>&#128090; Tienda de ropa</span>
-            <span>&#9986;&#65039; Peluquería</span>
-            <span>&#128736;&#65039; Ferretería</span>
-            <span>&#127981; Librería</span>
-            <span>&#128187; Administración general</span>
-          </div>
-        </div>
-        <div class="frame in" style="--i:2">
-          <div class="frame-bar"><span></span><span></span><span></span><small>GAMMA SG · Punto de venta</small></div>
-          <img src="Images/sg-caja.png" alt="Pantalla de punto de venta de GAMMA SG con productos, carrito y total a cobrar" width="1400" height="850" fetchpriority="high">
-        </div>
-      </div>
-    </section>
-
-    <!-- QUÉ HACE EL SISTEMA -->
-    <section class="section section-alt" id="sistema">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">GAMMA SG</span>
-          <h2>Todo lo que necesitás para manejar tu negocio</h2>
-          <p>Un sistema completo, simple y pensado para negocios argentinos.</p>
-        </div>
-        <div class="grid grid-3" data-reveal>
-          <article class="card shot-card">
-            <img src="Images/sg-caja.png" alt="Panel de caja de GAMMA SG" width="1400" height="850" loading="lazy">
-            <h3>Panel de caja</h3>
-            <p>Registrá ventas, cobros y movimientos de caja en tiempo real. Todo queda guardado.</p>
-          </article>
-          <article class="card shot-card">
-            <img src="Images/sg-ventas.png" alt="Control de ventas de GAMMA SG" width="1400" height="850" loading="lazy">
-            <h3>Control de ventas</h3>
-            <p>Historial completo con filtros por fecha, cliente y producto. Sabés cuánto vendés al instante.</p>
-          </article>
-          <article class="card shot-card">
-            <img src="Images/sg-stock.png" alt="Gestión de stock de GAMMA SG" width="1400" height="850" loading="lazy">
-            <h3>Gestión de stock</h3>
-            <p>Controlá tu inventario, recibí alertas de stock bajo y no te quedes nunca sin mercadería.</p>
-          </article>
-          <article class="card shot-card">
-            <img src="Images/sg-clientes.png" alt="Base de clientes de GAMMA SG" width="1400" height="850" loading="lazy">
-            <h3>Base de clientes</h3>
-            <p>Todos tus clientes ordenados, con historial de compras y datos de contacto.</p>
-          </article>
-          <article class="card shot-card">
-            <img src="Images/sg-estadisticas.png" alt="Reportes y estadísticas de GAMMA SG" width="1400" height="850" loading="lazy">
-            <h3>Reportes y estadísticas</h3>
-            <p>Gráficos claros para entender cómo va tu negocio y tomar mejores decisiones.</p>
-          </article>
-          <article class="card shot-card">
-            <img src="Images/sg-facturacion.png" alt="Facturación en GAMMA SG" width="1400" height="850" loading="lazy">
-            <h3>Facturación</h3>
-            <p>Generá remitos y comprobantes de forma rápida y sin errores.</p>
-          </article>
-        </div>
-        <div class="sistema-cta">
-          <p>¿Te interesa? Hablemos y te mostramos cómo funciona.</p>
-          <a href="https://wa.me/5493855134762?text=Hola!%20Vi%20el%20sistema%20de%20gestion%20y%20quiero%20mas%20info" target="_blank" rel="noopener" class="btn btn-wsp">
-            <svg width="20" height="20"><use href="#i-wsp"/></svg>Hablar por WhatsApp
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOLUCIONES -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Soluciones</span>
-          <h2>Más que un sistema: automatizamos tu negocio</h2>
-          <p>Herramientas probadas que te sacan el trabajo manual de encima.</p>
-        </div>
-        <div class="grid grid-3" data-reveal>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div>
-            <h3>WhatsApp automatizado</h3>
-            <p>Respuestas automáticas a las consultas de siempre. Ninguna consulta se queda sin atender.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
-            <h3>Emails automáticos</h3>
-            <p>Los correos se filtran, se priorizan y se responden solos mientras vos trabajás.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
-            <h3>Facturación express</h3>
-            <p>De horas de carga manual a minutos, sin errores.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-            <h3>Precios automáticos</h3>
-            <p>Tus clientes reciben la lista actualizada sin trabajo extra de tu parte.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
-            <h3>Presencia online</h3>
-            <p>Una web profesional atrae más clientes y genera confianza.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
-            <h3>Publicidad que vende</h3>
-            <p>Campañas en Google y Meta que multiplican tus ventas cuando se hacen bien.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- POR QUÉ GAMMA -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Beneficios</span>
-          <h2>¿Por qué elegir GAMMA?</h2>
-          <p>Resultados reales para negocios reales.</p>
-        </div>
-        <div class="grid grid-2" data-reveal>
-          <article class="card"><span class="card-num">01</span><h3>Ahorro de tiempo</h3><p>Automatizá las tareas repetitivas y recuperá horas valiosas para hacer crecer tu negocio.</p></article>
-          <article class="card"><span class="card-num">02</span><h3>Soporte local</h3><p>Un equipo argentino que entiende tu realidad y te acompaña en todo el proceso.</p></article>
-          <article class="card"><span class="card-num">03</span><h3>Reducción de costos</h3><p>Soluciones accesibles que reemplazan trabajo manual sin agrandar tu estructura.</p></article>
-          <article class="card"><span class="card-num">04</span><h3>Más ventas</h3><p>Bots y publicidad bien hecha que convierten más consultas en clientes.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- GAMMA SG -->
-    <section class="section">
-      <div class="container sg-grid">
-        <div class="sg-copy">
-          <span class="tag tag-green tag-dot">Nuevo producto</span>
-          <h2>Conocé <span class="accent">GAMMA SG</span><br>Sistema de Gestión</h2>
-          <p>El sistema completo para administrar tu negocio: ventas, inventario, facturación, clientes y mucho más. Todo en un solo lugar.</p>
-          <ul class="check-list">
-            <li><svg width="18" height="18"><use href="#i-check"/></svg>Punto de venta (POS)</li>
-            <li><svg width="18" height="18"><use href="#i-check"/></svg>Control de inventario</li>
-            <li><svg width="18" height="18"><use href="#i-check"/></svg>Gestión de clientes</li>
-            <li><svg width="18" height="18"><use href="#i-check"/></svg>Reportes y estadísticas</li>
-            <li><svg width="18" height="18"><use href="#i-check"/></svg>Multisucursal</li>
-            <li><svg width="18" height="18"><use href="#i-check"/></svg>Soporte incluido</li>
-          </ul>
-          <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="btn btn-wsp">
-            <svg width="20" height="20"><use href="#i-wsp"/></svg>Contactar por WhatsApp
-          </a>
-        </div>
-        <div class="sg-visual">
-          <div class="frame">
-            <div class="frame-bar"><span></span><span></span><span></span><small>GAMMA SG · Ventas</small></div>
-            <img src="Images/sg-ventas.png" alt="Pantalla de ventas de GAMMA SG" width="1400" height="850" loading="lazy">
-          </div>
-          <div class="plans" data-reveal>
-            <div class="plan"><div class="plan-name">Básico</div><div class="plan-price">$50.000<small>/mes</small></div></div>
-            <div class="plan featured"><div class="plan-name">Premium</div><div class="plan-price">$100.000<small>/mes</small></div></div>
-            <div class="plan"><div class="plan-name">Enterprise</div><div class="plan-price">$300.000<small>/mes</small></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CIFRAS -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="stats" data-reveal>
-          <div class="stat"><span class="stat-number">+42%</span><span class="stat-label">Aumento en ventas con bots</span></div>
-          <div class="stat"><span class="stat-number">5x</span><span class="stat-label">Más rápido en facturación</span></div>
-          <div class="stat"><span class="stat-number">24/7</span><span class="stat-label">Atención automática</span></div>
-          <div class="stat"><span class="stat-number">100%</span><span class="stat-label">Satisfacción de clientes</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA FINAL -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-box">
-          <h2>¿Listo para organizar tu negocio?</h2>
-          <p>Escribinos por WhatsApp y te mostramos el sistema sin compromiso.</p>
-          <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20ver%20una%20demo%20del%20sistema%20GAMMA%20SG" target="_blank" rel="noopener" class="btn btn-wsp btn-lg">
-            <svg width="20" height="20"><use href="#i-wsp"/></svg>Hablar por WhatsApp
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="wsp-float" aria-label="Contactar por WhatsApp">
-    <svg width="28" height="28"><use href="#i-wsp"/></svg>
-  </a>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <div class="footer-brand"><img src="Images/logo-gamma.svg" alt="" width="32" height="32">GAMMA</div>
-          <p class="footer-desc">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Contacto</h4>
-          <a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a>
-          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a>
-          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a>
-        </div>
-        <div class="footer-col">
-          <h4>Enlaces</h4>
-          <a href="servicios.html">Servicios</a>
-          <a href="informacion.html">Información</a>
-          <a href="quienes-somos.html">Quiénes somos</a>
-          <a href="contacto.html">Contacto</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Gamma Automatizaciones. Todos los derechos reservados.</p>
-        <p>Soporte argentino, en tu idioma.</p>
-      </div>
+    <div class="hv">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><small>GAMMA SG · Punto de venta</small></div><img src="Images/sg-caja.png" alt="Pantalla de punto de venta de GAMMA SG con productos, carrito y total a cobrar" width="1400" height="850" fetchpriority="high"></div>
+      <div class="fl f1"><svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Venta registrada</div>
+      <div class="fl f2"><svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Factura emitida</div>
+      <div class="fl f3"><svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Stock al día</div>
     </div>
-  </footer>
+  </div>
+  <div class="chips"><b>Ideal para</b><span>Agencia de lotería</span><span>Bar / Restaurante</span><span>Gimnasio</span><span>Kiosco / Almacén</span><span>Celulares</span><span>Tienda de ropa</span><span>Peluquería</span><span>Ferretería</span><span>Librería</span><span>Administración general</span></div>
+</div></header>
 
+<section class="sec alt" id="sistema"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">GAMMA SG</span><h2>Todo lo que necesitás para manejar tu negocio</h2><p>Un sistema completo, simple y pensado para negocios argentinos.</p></div>
+  <div class="tabs" role="tablist" data-reveal><button class="tb" role="tab" type="button" aria-selected="true" data-t="Panel de caja" data-p="Registrá ventas, cobros y movimientos de caja en tiempo real. Todo queda guardado." data-img="sg-caja.png" data-alt="Panel de caja de GAMMA SG"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>Panel de caja</button><button class="tb" role="tab" type="button" aria-selected="false" data-t="Control de ventas" data-p="Historial completo con filtros por fecha, cliente y producto. Sabés cuánto vendés al instante." data-img="sg-ventas.png" data-alt="Control de ventas de GAMMA SG"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>Control de ventas</button><button class="tb" role="tab" type="button" aria-selected="false" data-t="Gestión de stock" data-p="Controlá tu inventario, recibí alertas de stock bajo y no te quedes nunca sin mercadería." data-img="sg-stock.png" data-alt="Gestión de stock de GAMMA SG"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>Gestión de stock</button><button class="tb" role="tab" type="button" aria-selected="false" data-t="Base de clientes" data-p="Todos tus clientes ordenados, con historial de compras y datos de contacto." data-img="sg-clientes.png" data-alt="Base de clientes de GAMMA SG"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Base de clientes</button><button class="tb" role="tab" type="button" aria-selected="false" data-t="Reportes y estadísticas" data-p="Gráficos claros para entender cómo va tu negocio y tomar mejores decisiones." data-img="sg-estadisticas.png" data-alt="Reportes y estadísticas de GAMMA SG"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>Reportes y estadísticas</button><button class="tb" role="tab" type="button" aria-selected="false" data-t="Facturación" data-p="Generá remitos y comprobantes de forma rápida y sin errores." data-img="sg-facturacion.png" data-alt="Facturación en GAMMA SG"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg>Facturación</button></div>
+  <div class="tour" data-reveal>
+    <div><h3 id="tt">Panel de caja</h3><p id="tp">Registrá ventas, cobros y movimientos de caja en tiempo real. Todo queda guardado.</p><a class="btn w" href="https://wa.me/5493855134762?text=Hola!%20Vi%20el%20sistema%20de%20gestion%20y%20quiero%20mas%20info" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Hablar por WhatsApp</a></div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><small>GAMMA SG</small></div><img id="ti" src="Images/sg-caja.png" alt="Panel de caja de GAMMA SG" width="1400" height="850"></div>
+  </div>
+  <p class="scta">¿Te interesa? Hablemos y te mostramos cómo funciona.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Soluciones</span><h2>Más que un sistema: automatizamos tu negocio</h2><p>Herramientas probadas que te sacan el trabajo manual de encima.</p></div>
+  <div class="g3"><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><h3>WhatsApp automatizado</h3><p>Respuestas automáticas a las consultas de siempre. Ninguna consulta se queda sin atender.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><h3>Emails automáticos</h3><p>Los correos se filtran, se priorizan y se responden solos mientras vos trabajás.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div><h3>Facturación express</h3><p>De horas de carga manual a minutos, sin errores.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Precios automáticos</h3><p>Tus clientes reciben la lista actualizada sin trabajo extra de tu parte.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Presencia online</h3><p>Una web profesional atrae más clientes y genera confianza.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div><h3>Publicidad que vende</h3><p>Campañas en Google y Meta que multiplican tus ventas cuando se hacen bien.</p></article></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Productos y precios</span><h2>Todo lo que tenemos para tu negocio</h2><p>Elegí lo que necesitás. Los precios están a la vista y, si dudás, te orientamos sin compromiso.</p></div>
+  <div class="g3"><a class="c cat" href="servicios.html#sistema" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Sistema de gestión GAMMA SG</h3><p>Caja, ventas, stock, clientes y facturación en un solo lugar.</p><span class="pr">Desde $20.000<small>/mes</small></span></a><a class="c cat" href="servicios.html#bots" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><h3>Bot de WhatsApp</h3><p>Atiende los chats de tu negocio las 24 horas, para consultas o para ventas.</p><span class="pr">Desde $200.000<small>/mes</small></span></a><a class="c cat" href="servicios.html#productos" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></div><h3>GAMMA CAJA y GAMMA GYM</h3><p>Planillas listas para controlar tu caja o tu gimnasio, con entrega al instante.</p><span class="pr">$50.000<small> pago único</small></span></a><a class="c cat" href="servicios.html#herramientas" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Herramientas</h3><p>Consulta de CUITs y recolector de Maps, listas para contratar.</p><span class="pr q">A consultar</span></a><a class="c cat" href="servicios.html#web" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Página web y publicidad</h3><p>Webs modernas y campañas en Meta y Google para captar clientes.</p><span class="pr">Web desde $100.000<small>/mes</small></span></a><a class="c cat" href="servicios.html#automatizaciones" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><h3>Automatizaciones</h3><p>Mails, facturas y listas que se hacen solos, sin trabajo manual.</p><span class="pr">1000 USD</span></a></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Beneficios</span><h2>¿Por qué elegir GAMMA?</h2><p>Resultados reales para negocios reales.</p></div>
+  <div class="g2"><article class="c wy" data-reveal><span class="n">01</span><div><h3>Ahorro de tiempo</h3><p>Automatizá las tareas repetitivas y recuperá horas valiosas para hacer crecer tu negocio.</p></div></article><article class="c wy" data-reveal><span class="n">02</span><div><h3>Soporte local</h3><p>Un equipo argentino que entiende tu realidad y te acompaña en todo el proceso.</p></div></article><article class="c wy" data-reveal><span class="n">03</span><div><h3>Reducción de costos</h3><p>Soluciones accesibles que reemplazan trabajo manual sin agrandar tu estructura.</p></div></article><article class="c wy" data-reveal><span class="n">04</span><div><h3>Más ventas</h3><p>Bots y publicidad bien hecha que convierten más consultas en clientes.</p></div></article></div>
+</div></section>
+
+<section class="sec dk"><div class="wrap sg">
+  <div data-reveal>
+    <span class="tag">Nuevo producto</span>
+    <h2>Conocé <span class="gr">GAMMA SG</span><br>Sistema de Gestión</h2>
+    <p>El sistema completo para administrar tu negocio: ventas, inventario, facturación, clientes y mucho más. Todo en un solo lugar.</p>
+    <ul class="ck"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Punto de venta (POS)</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Control de inventario</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Gestión de clientes</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Reportes y estadísticas</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Multisucursal</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Soporte incluido</li></ul>
+    <a class="btn w" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Contactar por WhatsApp</a>
+  </div>
+  <div data-reveal>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><small>GAMMA SG · Ventas</small></div><img src="Images/sg-ventas.png" alt="Pantalla de ventas de GAMMA SG" width="1400" height="850" loading="lazy"></div>
+    <div class="plans"><a class="plan" href="servicios.html#sistema"><b>Beginner</b><strong>$20.000<small>/mes</small></strong></a><a class="plan" href="servicios.html#sistema"><b>Básico</b><strong>$50.000<small>/mes</small></strong></a><a class="plan" href="servicios.html#sistema"><b>Completo + ARCA</b><strong>$100.000<small>/mes</small></strong></a><a class="plan" href="servicios.html#sistema"><b>Completo + facturas automáticas</b><strong>$100.000<small>/mes</small></strong></a><a class="plan f" href="servicios.html#sistema"><b>Completo + ARCA + facturas automáticas</b><strong>$150.000<small>/mes</small></strong></a></div>
+    <a class="more" href="servicios.html">Ver todos los servicios y precios <svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="stats"><div class="st" data-reveal><b><span data-count="42" data-pre="+" data-suf="%">+42%</span></b><span>Aumento en ventas con bots</span></div><div class="st" data-reveal><b><span data-count="5" data-pre="" data-suf="x">5x</span></b><span>Más rápido en facturación</span></div><div class="st" data-reveal><b>24/7</b><span>Atención automática</span></div><div class="st" data-reveal><b><span data-count="100" data-pre="" data-suf="%">100%</span></b><span>Satisfacción de clientes</span></div></div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="cb" data-reveal>
+  <h2>¿Listo para organizar tu negocio?</h2><p>Escribinos por WhatsApp y te mostramos el sistema sin compromiso.</p><a class="btn k lg" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20ver%20una%20demo%20del%20sistema%20GAMMA%20SG" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Hablar por WhatsApp</a>
+</div></div></section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="fg">
+    <div><a class="brand" href="index.html"><img src="Images/logo-gamma.svg" alt="" width="28" height="28">GAMMA</a><p class="fd">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p></div>
+    <div><h4>Contacto</h4><a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a><a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a><a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a></div>
+    <div><h4>Enlaces</h4><a href="servicios.html">Servicios</a><a href="informacion.html">Información</a><a href="quienes-somos.html">Quiénes somos</a><a href="contacto.html">Contacto</a></div>
+  </div>
+  <div class="fb"><p>© 2026 Gamma Automatizaciones. Todos los derechos reservados.</p><p>Soporte argentino, en tu idioma.</p></div>
+</div></footer>
+<a class="wf" data-track="wsp-float" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
   <script src="js/site.js"></script>
   <script src="js/wsp-modal.js"></script>
+  <script src="js/tour.js"></script>
 </body>
 </html>

@@ -9,23 +9,19 @@
   <link rel="icon" href="Images/logo-gamma.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>(function(){var d=document.documentElement,l,t;try{l=localStorage.gamma_anim}catch(e){}if(l!=='full'&&l!=='reduced'&&l!=='none')l=matchMedia('(prefers-reduced-motion:reduce)').matches?'none':'full';d.dataset.anim=l;try{t=sessionStorage.gamma_theme}catch(e){}if(t!=='light'&&t!=='dark'){var h=(new Date().getUTCHours()+21)%24;t=(h>=20||h<7)?'dark':'light'}d.dataset.theme=t})()</script>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/ui.css">
-  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
-  <main class="hero hero-center" style="min-height: 100dvh; display: grid; place-items: center;">
-    <div class="hero-bg"></div>
-    <div class="container hero-copy">
-      <span class="tag">Error 404</span>
-      <h1>Esta página no existe</h1>
-      <p class="hero-sub">El link puede estar mal escrito o la página se movió. Volvé al inicio y seguimos desde ahí.</p>
-      <div class="hero-actions" style="justify-content: center; margin-top: 32px;">
-        <a href="/" class="btn btn-primary btn-lg">Ir al inicio</a>
-        <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Escribinos por WhatsApp</a>
-      </div>
-    </div>
-  </main>
+  <main class="ph e404"><div class="wrap">
+    <span class="tag">Error 404</span>
+    <h1>Esta página no existe</h1>
+    <p class="sub">El link puede estar mal escrito o la página se movió. Volvé al inicio y seguimos desde ahí.</p>
+    <div class="acts"><a href="/" class="btn y lg">Ir al inicio</a><a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="btn g lg">Escribinos por WhatsApp</a></div>
+  </div></main>
 </body>
 </html>

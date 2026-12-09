@@ -1,69 +1,11 @@
-/* GAMMA — pie de página y botón flotante de WhatsApp */
-.footer { background: var(--bg-alt); border-top: 1px solid var(--border); padding-top: 64px; }
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
-  gap: 48px;
-  padding-bottom: 48px;
-}
-.footer-brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-  font-size: 1.125rem;
-  font-weight: 900;
-  letter-spacing: .12em;
-}
-.footer-brand img { width: 32px; height: 32px; }
-.footer-desc { max-width: 320px; color: var(--text-2); font-size: .9375rem; }
-.footer-col h4 {
-  margin-bottom: 16px;
-  color: var(--text-3);
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-}
-.footer-col a {
-  display: block;
-  padding: 6px 0;
-  color: var(--text-2);
-  font-size: .9375rem;
-  transition: color var(--dur) var(--ease);
-}
-.footer-col a:hover { color: var(--accent); }
-.footer-bottom {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 20px 0;
-  border-top: 1px solid var(--border);
-  color: var(--text-3);
-  font-size: .8125rem;
-}
-
-.wsp-float {
-  position: fixed;
-  right: 20px;
-  bottom: max(20px, env(safe-area-inset-bottom));
-  z-index: 90;
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: var(--r-full);
-  background: var(--wsp);
-  color: #fff;
-  box-shadow: var(--shadow);
-  transition: transform var(--dur) var(--ease), background-color var(--dur) var(--ease);
-}
-.wsp-float:hover { background: var(--wsp-2); transform: scale(1.06); }
-.wsp-float:active { transform: scale(.96); }
-
-@media (max-width: 768px) {
-  .footer { padding-top: 48px; }
-  .footer-grid { grid-template-columns: 1fr; gap: 32px; padding-bottom: 32px; }
-  .footer-bottom { justify-content: center; text-align: center; }
+/* GAMMA — pie de página. */
+.ft{padding:64px 0 32px;background:var(--bg2);border-top:1px solid var(--bd)}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.ft h4{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);margin-bottom:12px}
+.ft a:not(.brand){display:block;padding:3px 0;color:var(--t2);font-size:.9rem;font-weight:600}
+.ft a:not(.brand):hover{color:var(--k);text-decoration:underline}
+.ft .fd{color:var(--t2);font-size:.9rem;margin-top:12px;max-width:34ch}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:48px;padding-top:24px;border-top:1px solid var(--bd);font-size:.8rem;color:var(--t3)}
+@media(max-width:640px){
+  .fg{grid-template-columns:minmax(0,1fr)}
 }

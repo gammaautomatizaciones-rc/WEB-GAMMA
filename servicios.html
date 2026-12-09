@@ -22,14 +22,15 @@
   <link rel="apple-touch-icon" href="Images/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>(function(){var d=document.documentElement,l,t;try{l=localStorage.gamma_anim}catch(e){}if(l!=='full'&&l!=='reduced'&&l!=='none')l=matchMedia('(prefers-reduced-motion:reduce)').matches?'none':'full';d.dataset.anim=l;try{t=sessionStorage.gamma_theme}catch(e){}if(t!=='light'&&t!=='dark'){var h=(new Date().getUTCHours()+21)%24;t=(h>=20||h<7)?'dark':'light'}d.dataset.theme=t})()</script>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/nav.css">
   <link rel="stylesheet" href="css/ui.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/servicios.css">
-  <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/anim.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/wsp-modal.css">
 
   <!-- Google Ads: etiqueta + conversión (la dispara el modal de WhatsApp y el formulario) -->
@@ -56,262 +57,62 @@
     loadScript(function(){beTracker.t({hash:"795a3a203fc46041a1ec01c59c1623c3"})});
   </script>
 </head>
-
 <body>
-  <!-- Iconos reutilizados en la página -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
-  </svg>
+<nav class="nav" aria-label="Principal"><div class="wrap in">
+  <a class="brand" href="index.html"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="30" height="30">GAMMA</a>
+  <div class="nl"><a href="index.html">Inicio</a><a href="informacion.html">Información</a><a href="servicios.html" class="act">Servicios</a><a href="quienes-somos.html">Nosotros</a><a href="contacto.html">Contacto</a></div>
+  <button class="tt" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+  <a class="cta btn y s" data-track="nav-cta" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener">Escribinos</a>
+  <button class="nt" type="button" aria-label="Abrir menú" aria-expanded="false"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+</div></nav>
+<main>
+<header class="ph"><div class="wrap"><span class="tag">Nuestros servicios</span><h1>Soluciones que <span class="gr">transforman</span> tu negocio</h1><p class="sub">Desde automatizaciones hasta campañas publicitarias. Todo lo que necesitás para escalar.</p><nav class="snav" aria-label="Secciones"><a href="#sistema">Sistema</a><a href="#bots">Bots</a><a href="#productos">Planillas</a><a href="#herramientas">Herramientas</a><a href="#web">Web y publicidad</a><a href="#automatizaciones">Automatizaciones</a></nav></div></header>
+<section class="sec alt" id="sistema"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">GAMMA SG</span><h2>Sistema de gestión</h2><p>Caja, ventas, stock, clientes y facturación en un solo lugar. Elegí el plan que se ajusta a tu negocio.</p></div>
+  <div class="g5"><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Beginner</h3><p>El más básico: para empezar a ordenar tu negocio.</p><div class="btm"><span class="pr">$20.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20plan%20Beginner%20de%20GAMMA%20SG" target="_blank" rel="noopener">Lo quiero</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Básico</h3><p>Lo esencial para llevar tu negocio ordenado.</p><div class="btm"><span class="pr">$50.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20plan%20B%C3%A1sico%20de%20GAMMA%20SG" target="_blank" rel="noopener">Lo quiero</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Completo + ARCA</h3><p>El sistema completo con facturación electrónica ARCA.</p><div class="btm"><span class="pr">$100.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20plan%20Completo%20%2B%20ARCA%20de%20GAMMA%20SG" target="_blank" rel="noopener">Lo quiero</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Completo + facturas automáticas</h3><p>El sistema completo y las facturas de compra se cargan solas, sin tipear. Sin facturación ARCA.</p><div class="btm"><span class="pr">$100.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20plan%20Completo%20%2B%20facturas%20autom%C3%A1ticas%20de%20GAMMA%20SG" target="_blank" rel="noopener">Lo quiero</a></div></article><article class="c sv fe" data-reveal><span class="badge">Todo incluido</span><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Completo + ARCA + facturas automáticas</h3><p>Todo incluido: facturación electrónica ARCA y carga automática de facturas.</p><div class="btm"><span class="pr">$150.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20plan%20Completo%20%2B%20ARCA%20%2B%20facturas%20autom%C3%A1ticas%20de%20GAMMA%20SG" target="_blank" rel="noopener">Lo quiero</a></div></article></div>
+  <p class="scta">Precios por mes. ¿No sabés cuál te conviene? Escribinos y te orientamos.</p>
+</div></section>
 
-  <nav class="navbar" aria-label="Principal">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-brand"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="32" height="32">GAMMA</a>
-      <div class="nav-links">
-        <a href="index.html">Inicio</a>
-        <a href="informacion.html">Información</a>
-        <a href="servicios.html" class="active">Servicios</a>
-        <a href="quienes-somos.html">Nosotros</a>
-        <a href="contacto.html">Contacto</a>
-      </div>
-      <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="nav-cta">Escribinos</a>
-      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
+<section class="sec" id="bots"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Bots</span><h2>Bot de WhatsApp que atiende por vos</h2><p>Atiende los chats de tu negocio las 24 horas, para consultas o para cerrar ventas. Cargamos tu listado y lo entrenamos con la información de tu negocio.</p></div>
+  <div class="g2"><article class="c sv fe" data-reveal><span class="badge">Recomendado</span><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><h3>Bot Oficial</h3><p>100% estable e incluye la configuración: lo dejamos andando en una sesión juntos.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Atiende las 24 horas</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Para consultas o para ventas</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Se pausa solo cuando interviene una persona</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Panel con estadísticas y seguimientos</li></ul><div class="btm"><span class="pr">$200.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20Bot%20Oficial%20de%20WhatsApp" target="_blank" rel="noopener">Lo quiero</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></div><h3>Bot Premium</h3><p>Todo lo del Bot Oficial, con respuestas de máxima calidad: no inventa ni se equivoca.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Respuestas de máxima calidad</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lee tu sitio web y trae fotos y datos</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Todo configurable a tu medida</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Panel con estadísticas y seguimientos</li></ul><div class="btm"><span class="pr">$500.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20el%20Bot%20Premium%20de%20WhatsApp" target="_blank" rel="noopener">Lo quiero</a></div></article></div>
+</div></section>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero hero-center">
-      <div class="hero-bg"></div>
-      <div class="container">
-        <div class="hero-copy">
-          <span class="tag in" style="--i:0">Nuestros servicios</span>
-          <h1 class="in" style="--i:1">Soluciones que <span class="accent">transforman</span> tu negocio</h1>
-          <p class="hero-sub in" style="--i:2">Desde automatizaciones hasta campañas publicitarias. Todo lo que necesitás para escalar.</p>
-        </div>
-      </div>
-    </section>
+<section class="sec alt" id="productos"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Pago único</span><h2>Planillas listas para usar</h2><p>Pagás una sola vez y las recibís por mail al instante, con su guía.</p></div>
+  <div class="g2"><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></div><h3>GAMMA CAJA</h3><p>Control de caja y flujo de fondos para pymes y emprendedores.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Varios fondos: efectivo, Mercado Pago, banco y dólares</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tablero visual con gráficos</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Deudas por cobrar y por pagar, con alertas</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Guía rápida en PDF</li></ul><div class="btm"><span class="pr">$50.000<small> pago único</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20GAMMA%20CAJA" target="_blank" rel="noopener">Quiero GAMMA CAJA</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div><h3>GAMMA GYM</h3><p>Gestión integral para gimnasios, boxes y estudios de entrenamiento de 30 a 200 socios.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Deudores del mes</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aptos médicos vencidos</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Resultado del mes y bajas silenciosas</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Socios, planes, cobros, asistencias y gastos</li></ul><div class="btm"><span class="pr">$50.000<small> pago único</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20GAMMA%20GYM" target="_blank" rel="noopener">Quiero GAMMA GYM</a></div></article></div>
+</div></section>
 
-    <!-- DESTACADOS -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Destacados</span>
-          <h2>Servicios más solicitados</h2>
-          <p>Los favoritos de nuestros clientes.</p>
-        </div>
-        <div class="rail" data-reveal role="region" aria-label="Servicios más solicitados" tabindex="0">
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
-            <h3>Página web (dominio incluido)</h3>
-            <p>Webs modernas, rápidas y optimizadas para ventas. Con el dominio a cargo de la empresa.</p>
-            <div class="price">$150.000<small>/mes</small></div>
-            <a href="https://wa.me/5493855134762?text=Quiero%20una%20Página%20Web" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
-            <h3>Página web (con tu dominio)</h3>
-            <p>Webs modernas, rápidas y optimizadas para ventas. Usamos el dominio propio que ya tenés.</p>
-            <div class="price">$100.000<small>/mes</small></div>
-            <a href="https://wa.me/5493855134762?text=Quiero%20una%20Página%20Web" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div>
-            <h3>Web + Admin + Base de datos</h3>
-            <p>Página web profesional con panel de administración y base de datos incluida.</p>
-            <div class="price">$250.000<small>/mes</small></div>
-            <a href="https://wa.me/5493855134762?text=Quiero%20Web%20con%20Panel%20Admin%20y%20Base%20de%20Datos" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
-            <h3>Campañas en Meta</h3>
-            <p>Gestión profesional de publicidad en Instagram y Facebook para escalar ventas.</p>
-            <div class="price">$600.000<small>/mes</small></div>
-            <a href="https://wa.me/5493855134762?text=Quiero%20Campañas%20Meta" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
-            <h3>Google Ads</h3>
-            <p>Publicidad orientada a captar clientes potenciales con intención real de compra.</p>
-            <div class="price">$750.000<small>/mes</small></div>
-            <a href="https://wa.me/5493855134762?text=Quiero%20Campañas%20Google" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="sec" id="herramientas"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Herramientas</span><h2>Herramientas para contratar</h2><p>Soluciones que ya tenemos andando. Contanos qué necesitás y te pasamos el precio.</p></div>
+  <div class="g2"><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Consulta de CUITs</h3><p>Consultá los CUITs de tus clientes y proveedores y mirá su situación y su riesgo, con alertas, en un solo lugar.</p><div class="btm"><span class="pr q">A consultar</span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20info%20de%20la%20Consulta%20de%20CUITs" target="_blank" rel="noopener">Consultar</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Recolector de Maps</h3><p>Juntamos los lugares de un rubro o de una zona de Maps, con sus datos y todas sus reseñas, ordenados y listos para usar.</p><div class="btm"><span class="pr q">A consultar</span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20info%20del%20Recolector%20de%20Maps" target="_blank" rel="noopener">Consultar</a></div></article></div>
+</div></section>
 
-    <!-- MÁS SERVICIOS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Catálogo completo</span>
-          <h2>Más servicios</h2>
-          <p>Automatizaciones avanzadas para cada área de tu negocio.</p>
-        </div>
-        <div class="grid grid-3" data-reveal>
-          <article class="card featured">
-            <span class="card-badge">Nuevo</span>
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div>
-            <h3>Web + Panel Admin + Base de datos</h3>
-            <p>Página web profesional con panel de administración propio y base de datos integrada.</p>
-            <ul class="check-list">
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Diseño profesional</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Panel admin completo</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Base de datos incluida</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Alojamiento y dominio</li>
-            </ul>
-            <div class="card-bottom">
-              <span class="price">$250.000<small>/mes</small></span>
-              <a href="https://wa.me/5493855134762?text=Quiero%20Web%20con%20Panel%20Admin%20y%20Base%20de%20Datos" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
-            <h3>Automatización de mails</h3>
-            <p>Responde tus correos automáticamente, sin que tengas que escribir cada uno.</p>
-            <ul class="check-list">
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Filtra y prioriza</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Responde en segundos</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Idiomas y redacción profesional</li>
-            </ul>
-            <div class="card-bottom">
-              <span class="price">1000 USD</span>
-              <a href="https://wa.me/5493855134762?text=Quiero%20Automatización%20de%20Mails" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
-            <h3>Mails en planilla + resumen</h3>
-            <p>Cada mail que entra queda guardado, con su resumen y una respuesta sugerida.</p>
-            <ul class="check-list">
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Automático</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Resumen breve</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Respuesta lista</li>
-            </ul>
-            <div class="card-bottom">
-              <span class="price">1000 USD</span>
-              <a href="https://wa.me/5493855134762?text=Quiero%20Mails%20en%20Planilla" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></div>
-            <h3>Automatización de facturas</h3>
-            <p>Cargá y emití facturas sin tipear nunca más.</p>
-            <ul class="check-list">
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Ahorrás horas</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Sin errores</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Reportes automáticos</li>
-            </ul>
-            <div class="card-bottom">
-              <span class="price">1000 USD</span>
-              <a href="https://wa.me/5493855134762?text=Quiero%20Facturas%20Automatizadas" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg></div>
-            <h3>Envío automático de listas</h3>
-            <p>Listas actualizadas a tus clientes una o dos veces al mes.</p>
-            <ul class="check-list">
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Totalmente automático</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Sin límite de envíos</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Siempre al día</li>
-            </ul>
-            <div class="card-bottom">
-              <span class="price">1000 USD</span>
-              <a href="https://wa.me/5493855134762?text=Quiero%20Listas%20Automáticas" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-            </div>
-          </article>
-          <article class="card featured">
-            <span class="card-badge">Popular</span>
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-            <h3>Bots para Instagram y WhatsApp</h3>
-            <p>Bots que venden solos: responden, agendan y cierran ventas.</p>
-            <ul class="check-list">
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Responden solos, sin que intervengas</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Atienden las 24 horas</li>
-              <li><svg width="16" height="16"><use href="#i-check"/></svg>Convierten +40% de las consultas</li>
-            </ul>
-            <div class="card-bottom">
-              <span class="price">500 USD</span>
-              <a href="https://wa.me/5493855134762?text=Quiero%20Bots%20Inteligentes" target="_blank" rel="noopener" class="btn btn-primary">Quiero esto</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="sec alt" id="web"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Web y publicidad</span><h2>Páginas web y campañas</h2><p>Para que te encuentren y te elijan. Lo más pedido por nuestros clientes.</p></div>
+  <div class="g5"><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Página web (dominio incluido)</h3><p>Webs modernas, rápidas y optimizadas para ventas. Con el dominio a cargo de la empresa.</p><div class="btm"><span class="pr">$150.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20una%20P%C3%A1gina%20Web" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Página web (con tu dominio)</h3><p>Webs modernas, rápidas y optimizadas para ventas. Usamos el dominio propio que ya tenés.</p><div class="btm"><span class="pr">$100.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20una%20P%C3%A1gina%20Web" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div><h3>Web + Admin + Base de datos</h3><p>Página web profesional con panel de administración y base de datos incluida.</p><div class="btm"><span class="pr">$250.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Web%20con%20Panel%20Admin%20y%20Base%20de%20Datos" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div><h3>Campañas en Meta</h3><p>Gestión profesional de publicidad en Instagram y Facebook para escalar ventas.</p><div class="btm"><span class="pr">$600.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Campa%C3%B1as%20Meta" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Google Ads</h3><p>Publicidad orientada a captar clientes potenciales con intención real de compra.</p><div class="btm"><span class="pr">$750.000<small>/mes</small></span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Campa%C3%B1as%20Google" target="_blank" rel="noopener">Quiero esto</a></div></article></div>
+</div></section>
 
-    <!-- RESULTADOS -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Resultados</span>
-          <h2>Ejemplos de uso</h2>
-          <p>Casos reales de nuestros clientes.</p>
-        </div>
-        <div class="grid grid-3" data-reveal>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
-            <h3>Ecommerce saturado de mensajes</h3>
-            <p>Implementamos un bot para Instagram y WhatsApp y lograron <strong>+42% en ventas</strong>.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></div>
-            <h3>Pyme facturando a mano</h3>
-            <p>Automatizamos el proceso: de <strong>5 horas a 12 minutos</strong>.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
-            <h3>Marca sin ventas claras</h3>
-            <p>Nueva web + Google Ads = <strong>3.2x ROAS</strong>.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="sec" id="automatizaciones"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Automatizaciones</span><h2>Automatizaciones para cada área</h2><p>Tareas que se hacen solas, para que dediques tu tiempo a hacer crecer el negocio.</p></div>
+  <div class="g2"><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><h3>Automatización de mails</h3><p>Responde tus correos automáticamente, sin que tengas que escribir cada uno.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Filtra y prioriza</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Responde en segundos</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Idiomas y redacción profesional</li></ul><div class="btm"><span class="pr">1000 USD</span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Automatizaci%C3%B3n%20de%20Mails" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div><h3>Mails en planilla + resumen</h3><p>Cada mail que entra queda guardado, con su resumen y una respuesta sugerida.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Automático</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Resumen breve</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Respuesta lista</li></ul><div class="btm"><span class="pr">1000 USD</span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Mails%20en%20Planilla" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></div><h3>Automatización de facturas</h3><p>Cargá y emití facturas sin tipear nunca más.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ahorrás horas</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sin errores</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Reportes automáticos</li></ul><div class="btm"><span class="pr">1000 USD</span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Facturas%20Automatizadas" target="_blank" rel="noopener">Quiero esto</a></div></article><article class="c sv" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg></div><h3>Envío automático de listas</h3><p>Listas actualizadas a tus clientes una o dos veces al mes.</p><ul class="cl"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Totalmente automático</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sin límite de envíos</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Siempre al día</li></ul><div class="btm"><span class="pr">1000 USD</span><a class="btn y s" href="https://wa.me/5493855134762?text=Quiero%20Listas%20Autom%C3%A1ticas" target="_blank" rel="noopener">Quiero esto</a></div></article></div>
+</div></section>
 
-    <!-- CTA FINAL -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-box">
-          <h2>¿Necesitás algo a medida?</h2>
-          <p>Contanos tu problema y te armamos la solución perfecta.</p>
-          <a href="contacto.html" class="btn btn-primary btn-lg">Hablemos de tu proyecto</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="wsp-float" aria-label="Contactar por WhatsApp">
-    <svg width="28" height="28"><use href="#i-wsp"/></svg>
-  </a>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <div class="footer-brand"><img src="Images/logo-gamma.svg" alt="" width="32" height="32">GAMMA</div>
-          <p class="footer-desc">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Contacto</h4>
-          <a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a>
-          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a>
-          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a>
-        </div>
-        <div class="footer-col">
-          <h4>Enlaces</h4>
-          <a href="servicios.html">Servicios</a>
-          <a href="informacion.html">Información</a>
-          <a href="quienes-somos.html">Quiénes somos</a>
-          <a href="contacto.html">Contacto</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Gamma Automatizaciones. Todos los derechos reservados.</p>
-        <p>Soporte argentino, en tu idioma.</p>
-      </div>
-    </div>
-  </footer>
-
+<section class="sec"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Resultados</span><h2>Ejemplos de uso</h2><p>Casos reales de nuestros clientes.</p></div>
+  <div class="g3"><article class="c res" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Ecommerce saturado de mensajes</h3><p>Implementamos un bot para Instagram y WhatsApp y lograron <strong>+42% en ventas</strong>.</p></article><article class="c res" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></div><h3>Pyme facturando a mano</h3><p>Automatizamos el proceso: de <strong>5 horas a 12 minutos</strong>.</p></article><article class="c res" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div><h3>Marca sin ventas claras</h3><p>Nueva web + Google Ads = <strong>3.2x ROAS</strong>.</p></article></div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="cb" data-reveal><h2>¿Necesitás algo a medida?</h2><p>Contanos tu problema y te armamos la solución perfecta.</p><a class="btn k lg" href="contacto.html">Hablemos de tu proyecto</a></div></div></section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="fg">
+    <div><a class="brand" href="index.html"><img src="Images/logo-gamma.svg" alt="" width="28" height="28">GAMMA</a><p class="fd">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p></div>
+    <div><h4>Contacto</h4><a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a><a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a><a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a></div>
+    <div><h4>Enlaces</h4><a href="servicios.html">Servicios</a><a href="informacion.html">Información</a><a href="quienes-somos.html">Quiénes somos</a><a href="contacto.html">Contacto</a></div>
+  </div>
+  <div class="fb"><p>© 2026 Gamma Automatizaciones. Todos los derechos reservados.</p><p>Soporte argentino, en tu idioma.</p></div>
+</div></footer>
+<a class="wf" data-track="wsp-float" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
   <script src="js/site.js"></script>
   <script src="js/wsp-modal.js"></script>
 </body>

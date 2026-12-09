@@ -22,14 +22,15 @@
   <link rel="apple-touch-icon" href="Images/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>(function(){var d=document.documentElement,l,t;try{l=localStorage.gamma_anim}catch(e){}if(l!=='full'&&l!=='reduced'&&l!=='none')l=matchMedia('(prefers-reduced-motion:reduce)').matches?'none':'full';d.dataset.anim=l;try{t=sessionStorage.gamma_theme}catch(e){}if(t!=='light'&&t!=='dark'){var h=(new Date().getUTCHours()+21)%24;t=(h>=20||h<7)?'dark':'light'}d.dataset.theme=t})()</script>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/nav.css">
   <link rel="stylesheet" href="css/ui.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/quienes-somos.css">
-  <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/anim.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/wsp-modal.css">
 
   <!-- Google Ads: etiqueta + conversión (la dispara el modal de WhatsApp y el formulario) -->
@@ -46,171 +47,65 @@
     }
   </script>
 </head>
-
 <body>
-  <!-- Iconos reutilizados en la página -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
-  </svg>
+<nav class="nav" aria-label="Principal"><div class="wrap in">
+  <a class="brand" href="index.html"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="30" height="30">GAMMA</a>
+  <div class="nl"><a href="index.html">Inicio</a><a href="informacion.html">Información</a><a href="servicios.html">Servicios</a><a href="quienes-somos.html" class="act">Nosotros</a><a href="contacto.html">Contacto</a></div>
+  <button class="tt" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+  <a class="cta btn y s" data-track="nav-cta" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener">Escribinos</a>
+  <button class="nt" type="button" aria-label="Abrir menú" aria-expanded="false"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+</div></nav>
+<main>
+<header class="ph"><div class="wrap"><span class="tag">Sobre nosotros</span><h1>Aliados de tu <span class="gr">crecimiento</span></h1><p class="sub">Somos más que una empresa de tecnología. Nacimos para hacerle la vida más fácil a quienes emprenden, lideran o gestionan un negocio.</p></div></header>
+<section class="sec alt"><div class="wrap sp">
+  <div class="l" data-reveal><span class="tag">Nuestra historia</span><h2>De un emprendedor, para emprendedores</h2><p>Gamma nació de la experiencia de su fundador, Gastón Omar Ruiz, quien vio de cerca el desgaste de llevar un negocio y la falta de herramientas prácticas en el mercado.</p><p>La creó para transformar la manera en la que las pymes y los comercios acceden a la tecnología, con calidez humana y sin costos ocultos.</p><p>Hoy trabajamos desde Córdoba capital, con un equipo argentino que acompaña a cada cliente de manera cercana, personal y constante.</p></div>
+  <div class="rows"><article class="c rw" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3>Confianza</h3><p>Soporte real, humano y argentino. Siempre vas a tener a alguien que te acompañe.</p></div></article><article class="c rw" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div><div><h3>Calidad</h3><p>Cada solución es personalizada. Nos metemos de lleno en tu realidad.</p></div></article><article class="c rw" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></div><div><h3>Accesible</h3><p>Precios transparentes y mucho más accesibles que los de las consultoras tradicionales.</p></div></article></div>
+</div></section>
 
-  <nav class="navbar" aria-label="Principal">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-brand"><img src="Images/logo-gamma.svg" alt="Logo GAMMA" width="32" height="32">GAMMA</a>
-      <div class="nav-links">
-        <a href="index.html">Inicio</a>
-        <a href="informacion.html">Información</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="quienes-somos.html" class="active">Nosotros</a>
-        <a href="contacto.html">Contacto</a>
-      </div>
-      <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="nav-cta">Escribinos</a>
-      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
+<section class="sec dk" id="liderazgo"><div class="wrap ld">
+  <article class="ceo" data-reveal>
+    <div class="av" aria-hidden="true">GR</div>
+    <h3>Gastón Omar Ruiz</h3>
+    <span class="rl">Fundador y CEO</span>
+    <p>GAMMA Automatizaciones</p>
+    <div class="lc"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Córdoba capital, Argentina</div>
+  </article>
+  <div data-reveal>
+    <span class="tag">Liderazgo</span>
+    <h2>Un equipo que da la cara</h2>
+    <p class="lp">Detrás de GAMMA hay personas reales, con nombre y apellido. Al frente de la empresa está su fundador y CEO, Gastón Omar Ruiz, quien conduce el rumbo de GAMMA y acompaña de cerca a quienes confían en nosotros.</p>
+    <ul class="ck"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Hablamos personalmente con cada cliente</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Primero entendemos tu negocio, después te proponemos una solución</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Te acompañamos antes, durante y después de la implementación</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Atención 24/7 en cualquiera de nuestros servicios</li></ul>
+    <a class="btn w" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20hablar%20con%20el%20equipo%20de%20GAMMA" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Hablá con nosotros</a>
+  </div>
+</div></section>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero hero-center">
-      <div class="hero-bg"></div>
-      <div class="container hero-copy">
-        <span class="tag in" style="--i:0">Sobre nosotros</span>
-        <h1 class="in" style="--i:1">Aliados de tu <span class="accent">crecimiento</span></h1>
-        <p class="hero-sub in" style="--i:2">Somos más que una empresa de tecnología. Nacimos para hacerle la vida más fácil a quienes emprenden, lideran o gestionan un negocio.</p>
-      </div>
-    </section>
+<section class="sec"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Cómo trabajamos</span><h2>Así tratamos a cada cliente</h2><p>Cercanía, respuestas rápidas y un trato humano: así trabajamos todos los días.</p></div>
+  <div class="g3"><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><h3>Trato cercano y amistoso</h3><p>Te hablamos como a un socio: simple, cálido y sin tecnicismos.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><h3>Conversación personal</h3><p>Hablamos personalmente con cada cliente para entender lo que necesita su negocio.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Atención 24/7</h3><p>Estamos disponibles las 24 horas, los 7 días, en cualquiera de nuestros servicios.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h3>Soluciones a medida</h3><p>Cada negocio es único: adaptamos las herramientas a tu realidad.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></div><h3>Precios claros</h3><p>Sin sorpresas ni costos ocultos: sabés lo que pagás desde el primer día.</p></article><article class="c" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div><h3>Acompañamiento constante</h3><p>Te capacitamos a vos y a tu equipo, y seguimos a tu lado a medida que crecés.</p></article></div>
+</div></section>
 
-    <!-- HISTORIA -->
-    <section class="section section-alt">
-      <div class="container story">
-        <div class="story-copy">
-          <div class="section-header left">
-            <span class="tag">Nuestra historia</span>
-            <h2>De emprendedores, para emprendedores</h2>
-          </div>
-          <p>Gamma surge de la experiencia de dos emprendedores que vieron de cerca el desgaste de llevar un negocio y la falta de herramientas prácticas en el mercado.</p>
-          <p>Creamos Gamma para transformar la manera en la que las pymes y los comercios acceden a la tecnología, con calidez humana y sin costos ocultos.</p>
-        </div>
-        <div class="grid" data-reveal>
-          <article class="card card-row">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
-            <div>
-              <h3>Confianza</h3>
-              <p>Soporte real, humano y argentino. Siempre vas a tener a alguien que te acompañe.</p>
-            </div>
-          </article>
-          <article class="card card-row">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
-            <div>
-              <h3>Calidad</h3>
-              <p>Cada solución es personalizada. Nos metemos de lleno en tu realidad.</p>
-            </div>
-          </article>
-          <article class="card card-row">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></div>
-            <div>
-              <h3>Accesible</h3>
-              <p>Precios transparentes y mucho más accesibles que los de las consultoras tradicionales.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="sec alt"><div class="wrap"><div class="stats facts"><div class="st" data-reveal><b>Córdoba capital</b><span>Sede en Argentina</span></div><div class="st" data-reveal><b>24/7</b><span>Atención en todos los servicios</span></div><div class="st" data-reveal><b>Fundador y CEO</b><span>Gastón Omar Ruiz</span></div><div class="st" data-reveal><b>Trato personal</b><span>Hablamos con cada cliente</span></div></div></div></section>
 
-    <!-- POR QUÉ ELEGIRNOS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Beneficios</span>
-          <h2>¿Por qué elegirnos?</h2>
-          <p>Lo que nos diferencia del resto.</p>
-        </div>
-        <div class="grid grid-2" data-reveal>
-          <article class="card"><span class="card-num">01</span><h3>Hablamos tu idioma</h3><p>Nada de tecnicismos ni procesos imposibles. Hacemos que la tecnología sea simple y útil para vos.</p></article>
-          <article class="card"><span class="card-num">02</span><h3>Ahorro desde el día 1</h3><p>Ahorrás tiempo y dinero desde el primer mes. Automatizar es invertir en tranquilidad y eficiencia.</p></article>
-          <article class="card"><span class="card-num">03</span><h3>Soluciones escalables</h3><p>Empiezan por lo básico y te acompañan a medida que crecés. Sin límites.</p></article>
-          <article class="card"><span class="card-num">04</span><h3>Seguridad total</h3><p>Tu información y tus procesos quedan siempre bajo control, con total seguridad y privacidad.</p></article>
-        </div>
-      </div>
-    </section>
+<section class="sec"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Beneficios</span><h2>¿Por qué elegirnos?</h2><p>Lo que nos diferencia del resto.</p></div>
+  <div class="g2"><article class="c wy" data-reveal><span class="n">01</span><div><h3>Hablamos tu idioma</h3><p>Nada de tecnicismos ni procesos imposibles. Hacemos que la tecnología sea simple y útil para vos.</p></div></article><article class="c wy" data-reveal><span class="n">02</span><div><h3>Ahorro desde el día 1</h3><p>Ahorrás tiempo y dinero desde el primer mes. Automatizar es invertir en tranquilidad y eficiencia.</p></div></article><article class="c wy" data-reveal><span class="n">03</span><div><h3>Soluciones escalables</h3><p>Empiezan por lo básico y te acompañan a medida que crecés. Sin límites.</p></div></article><article class="c wy" data-reveal><span class="n">04</span><div><h3>Seguridad total</h3><p>Tu información y tus procesos quedan siempre bajo control, con total seguridad y privacidad.</p></div></article></div>
+</div></section>
 
-    <!-- TESTIMONIOS -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Testimonios</span>
-          <h2>Lo que dicen nuestros clientes</h2>
-          <p>Historias reales de quienes confiaron en Gamma.</p>
-        </div>
-        <div class="grid grid-3" data-reveal>
-          <article class="card quote">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
-            <p>Desde que automatizamos con Gamma, la administración de mi empresa es otra. Menos estrés, más control y más tiempo libre.</p>
-          </article>
-          <article class="card quote">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
-            <p>El mejor soporte, siempre me ayudan rápido y me dan soluciones concretas.</p>
-          </article>
-          <article class="card quote">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
-            <p>Implementaron bots en mi negocio y ahora atiendo consultas 24/7 sin estar pegado al teléfono. Increíble el cambio.</p>
-          </article>
-          <article class="card quote">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
-            <p>Pensé que la automatización era cara y complicada, pero Gamma me demostró lo contrario. Todo fue sencillo y rentable.</p>
-          </article>
-          <article class="card quote">
-            <div class="card-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div>
-            <p>La facturación automática me ahorra horas semanales. Ahora puedo enfocarme en hacer crecer mi marca en lugar de ocuparme del papeleo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA FINAL -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-box">
-          <h2>Sumate a la evolución digital</h2>
-          <p>Con Gamma, la tecnología deja de ser un problema y se convierte en tu mejor aliada.</p>
-          <a href="contacto.html" class="btn btn-primary btn-lg">Hablá con nosotros</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <a href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" class="wsp-float" aria-label="Contactar por WhatsApp">
-    <svg width="28" height="28"><use href="#i-wsp"/></svg>
-  </a>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <div class="footer-brand"><img src="Images/logo-gamma.svg" alt="" width="32" height="32">GAMMA</div>
-          <p class="footer-desc">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Contacto</h4>
-          <a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a>
-          <a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a>
-          <a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a>
-        </div>
-        <div class="footer-col">
-          <h4>Enlaces</h4>
-          <a href="servicios.html">Servicios</a>
-          <a href="informacion.html">Información</a>
-          <a href="quienes-somos.html">Quiénes somos</a>
-          <a href="contacto.html">Contacto</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Gamma Automatizaciones. Todos los derechos reservados.</p>
-        <p>Soporte argentino, en tu idioma.</p>
-      </div>
-    </div>
-  </footer>
-
+<section class="sec alt"><div class="wrap">
+  <div class="hd" data-reveal><span class="tag">Testimonios</span><h2>Lo que dicen nuestros clientes</h2><p>Historias reales de quienes confiaron en Gamma.</p></div>
+  <div class="g5"><article class="c qt" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div><p>Desde que automatizamos con Gamma, la administración de mi empresa es otra. Menos estrés, más control y más tiempo libre.</p></article><article class="c qt" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div><p>El mejor soporte, siempre me ayudan rápido y me dan soluciones concretas.</p></article><article class="c qt" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div><p>Implementaron bots en mi negocio y ahora atiendo consultas 24/7 sin estar pegado al teléfono. Increíble el cambio.</p></article><article class="c qt" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div><p>Pensé que la automatización era cara y complicada, pero Gamma me demostró lo contrario. Todo fue sencillo y rentable.</p></article><article class="c qt" data-reveal><div class="ic"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg></div><p>La facturación automática me ahorra horas semanales. Ahora puedo enfocarme en hacer crecer mi marca en lugar de ocuparme del papeleo.</p></article></div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="cb" data-reveal><h2>Sumate a la evolución digital</h2><p>Con Gamma, la tecnología deja de ser un problema y se convierte en tu mejor aliada.</p><a class="btn k lg" href="contacto.html">Hablá con nosotros</a></div></div></section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="fg">
+    <div><a class="brand" href="index.html"><img src="Images/logo-gamma.svg" alt="" width="28" height="28">GAMMA</a><p class="fd">Automatizamos tu negocio para que crezcas más rápido y con menos trabajo manual.</p></div>
+    <div><h4>Contacto</h4><a href="mailto:info@gammaautomatizaciones.com">info@gammaautomatizaciones.com</a><a href="https://wa.me/5493855134762" target="_blank" rel="noopener">+54 9 3855 13-4762</a><a href="https://instagram.com/gamma.caba" target="_blank" rel="noopener">@gamma.caba</a></div>
+    <div><h4>Enlaces</h4><a href="servicios.html">Servicios</a><a href="informacion.html">Información</a><a href="quienes-somos.html">Quiénes somos</a><a href="contacto.html">Contacto</a></div>
+  </div>
+  <div class="fb"><p>© 2026 Gamma Automatizaciones. Todos los derechos reservados.</p><p>Soporte argentino, en tu idioma.</p></div>
+</div></footer>
+<a class="wf" data-track="wsp-float" href="https://wa.me/5493855134762?text=Hola!%20Quiero%20info%20sobre%20GAMMA%20SG" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
   <script src="js/site.js"></script>
   <script src="js/wsp-modal.js"></script>
 </body>

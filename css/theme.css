@@ -1,0 +1,12 @@
+/* GAMMA — tema oscuro. Se aplica con data-theme="dark" en <html> (lo pone el <head> según la hora de Argentina; el botón lo cambia). */
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b0b0c;--bg2:#111113;--card:#18181b;--text:#fafafa;--t2:#a1a1aa;--t3:#71717a;--bd:#27272a;--ysoft:rgba(255,235,59,.14);--tagc:#FFEB3B;--emph:#FFEB3B;--xi-bg:#FFEB3B;--xi-c:#09090b;--glow2:rgba(255,255,255,.04)}
+[data-theme=dark] .tt .sun{display:block}
+[data-theme=dark] .tt .moon{display:none}
+[data-theme=dark] .gr,[data-theme=dark] .st b,[data-theme=dark] .res strong{background:none;color:var(--y)}
+[data-theme=dark] .hero{background:radial-gradient(50% 60% at 88% 8%,rgba(255,235,59,.14),transparent 70%),radial-gradient(40% 50% at 4% 0,var(--glow2),transparent 70%)}
+[data-theme=dark] .ph{background:radial-gradient(50% 90% at 50% 0,rgba(255,235,59,.16),transparent 70%)}
+[data-theme=dark] .nl a:hover,[data-theme=dark] .nl a.act{background:var(--card)}
+[data-theme=dark] .ft a:not(.brand):hover{color:var(--text)}
+[data-theme=dark] .c:hover{box-shadow:0 18px 40px -22px rgba(0,0,0,.9)}
+[data-theme=dark] .sec.dk{border-block:1px solid var(--bd)}
+[data-theme=dark] .snav a:hover,[data-theme=dark] .tb[aria-selected=true]{color:var(--k)}
