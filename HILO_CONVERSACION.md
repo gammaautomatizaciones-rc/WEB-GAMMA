@@ -1,7 +1,7 @@
 # HILO — WEB-GAMMA
 
 ## EN QUÉ QUEDAMOS
-Nuevo diseño publicado el 09/12/2026 (el "modelo 3" que eligió Gastón, con su paleta). Pendiente de él: precio de la **Consulta de CUITs** y del **Recolector de Maps** (hoy dicen "A consultar") y su foto para la tarjeta del fundador (hoy es un círculo con "GR").
+Nuevo diseño publicado el 09/12/2026, commit `226523e` (el "modelo 3" que eligió Gastón, con su paleta). Verificado en el dominio oficial: contenido, CSS/JS nuevos, modal de WhatsApp + conversión, formulario, analítica y comparación pixel a pixel contra el modelo. Pendiente de él: precio de la **Consulta de CUITs** y del **Recolector de Maps** (hoy dicen "A consultar") y su foto para la tarjeta del fundador (hoy es un círculo con "GR").
 
 ---
 
